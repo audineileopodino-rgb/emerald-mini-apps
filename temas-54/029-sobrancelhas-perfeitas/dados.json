@@ -1,0 +1,82 @@
+{
+  "numero": 29,
+  "slug": "sobrancelhas-perfeitas",
+  "categoria": "Beleza e profissões",
+  "categoria_por_idioma": {
+    "pt": "Beleza e profissões",
+    "es": "Belleza y profesiones",
+    "en": "Beauty & trades",
+    "it": "Bellezza e professioni"
+  },
+  "icone": "eye",
+  "destaque": false,
+  "nomes": {
+    "pt": "Sobrancelhas Perfeitas",
+    "es": "Cejas Perfectas",
+    "en": "Perfect Brows",
+    "it": "Sopracciglia Perfette"
+  },
+  "descricoes": {
+    "pt": "Design, mapeamento e henna passo a passo.",
+    "es": "Diseño, mapeo y henna paso a paso.",
+    "en": "Design, mapping and henna, step by step.",
+    "it": "Design, mappatura e henna passo dopo passo."
+  },
+  "modulos": 4,
+  "aulas": 9,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-3.webp célula 1 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Sobrancelhas Perfeitas",
+      "es": "Cejas Perfectas",
+      "en": "Perfect Brows",
+      "it": "Sopracciglia Perfette"
+    },
+    "subtitulo": {
+      "pt": "Design, mapeamento e henna passo a passo.",
+      "es": "Diseño, mapeo y henna paso a paso.",
+      "en": "Design, mapping and henna, step by step.",
+      "it": "Design, mappatura e henna passo dopo passo."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#44403c",
+    "cor_secundaria": "#d6d3d1",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 9,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

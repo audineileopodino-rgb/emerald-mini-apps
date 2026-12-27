@@ -1,0 +1,86 @@
+{
+  "numero": 12,
+  "slug": "yoga-iniciantes",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "flower",
+  "destaque": false,
+  "nomes": {
+    "pt": "Yoga para Iniciantes",
+    "es": "Yoga para Principiantes",
+    "en": "Yoga for Beginners",
+    "it": "Yoga per Principianti"
+  },
+  "descricoes": {
+    "pt": "Posturas simples, respiração e relaxamento passo a passo.",
+    "es": "Posturas simples, respiración y relajación paso a paso.",
+    "en": "Simple poses, breathing and relaxation, step by step.",
+    "it": "Posizioni semplici, respirazione e rilassamento passo dopo passo."
+  },
+  "modulos": 5,
+  "aulas": 13,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 2 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Yoga para Iniciantes",
+      "es": "Yoga para Principiantes",
+      "en": "Yoga for Beginners",
+      "it": "Yoga per Principianti"
+    },
+    "subtitulo": {
+      "pt": "Posturas simples, respiração e relaxamento passo a passo.",
+      "es": "Posturas simples, respiración y relajación paso a paso.",
+      "en": "Simple poses, breathing and relaxation, step by step.",
+      "it": "Posizioni semplici, respirazione e rilassamento passo dopo passo."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#15803d",
+    "cor_secundaria": "#86efac",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 13,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

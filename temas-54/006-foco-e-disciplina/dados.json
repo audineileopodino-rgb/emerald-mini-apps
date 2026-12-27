@@ -1,0 +1,87 @@
+{
+  "numero": 6,
+  "slug": "foco-e-disciplina",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "target",
+  "destaque": false,
+  "nomes": {
+    "pt": "Foco e Disciplina",
+    "es": "Enfoque y Disciplina",
+    "en": "Focus & Discipline",
+    "it": "Focus e Disciplina"
+  },
+  "descricoes": {
+    "pt": "Método simples para sair da procrastinação e cumprir suas metas.",
+    "es": "Método simple para salir de la procrastinación y cumplir tus metas.",
+    "en": "A simple method to stop procrastinating and hit your goals.",
+    "it": "Un metodo semplice per smettere di procrastinare e raggiungere i tuoi obiettivi."
+  },
+  "modulos": 5,
+  "aulas": 14,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 5 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Foco e Disciplina",
+      "es": "Enfoque y Disciplina",
+      "en": "Focus & Discipline",
+      "it": "Focus e Disciplina"
+    },
+    "subtitulo": {
+      "pt": "Método simples para sair da procrastinação e cumprir suas metas.",
+      "es": "Método simple para salir de la procrastinación y cumplir tus metas.",
+      "en": "A simple method to stop procrastinating and hit your goals.",
+      "it": "Un metodo semplice per smettere di procrastinare e raggiungere i tuoi obiettivi."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#065f46",
+    "cor_secundaria": "#34d399",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 14,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

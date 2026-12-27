@@ -1,0 +1,83 @@
+{
+  "numero": 37,
+  "slug": "anuncios-que-vendem",
+  "categoria": "Renda e marketing",
+  "categoria_por_idioma": {
+    "pt": "Renda e marketing",
+    "es": "Ingresos y marketing",
+    "en": "Income & marketing",
+    "it": "Reddito e marketing"
+  },
+  "icone": "megaphone",
+  "destaque": false,
+  "nomes": {
+    "pt": "Anúncios que Vendem",
+    "es": "Anuncios que Venden",
+    "en": "Ads that Sell",
+    "it": "Annunci che Vendono"
+  },
+  "descricoes": {
+    "pt": "Meta Ads e Google Ads explicados em linguagem simples.",
+    "es": "Meta Ads y Google Ads explicados en lenguaje simple.",
+    "en": "Meta Ads and Google Ads explained in simple language.",
+    "it": "Meta Ads e Google Ads spiegati in linguaggio semplice."
+  },
+  "modulos": 3,
+  "aulas": 10,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-4.webp célula 0 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Anúncios que Vendem",
+      "es": "Anuncios que Venden",
+      "en": "Ads that Sell",
+      "it": "Annunci che Vendono"
+    },
+    "subtitulo": {
+      "pt": "Meta Ads e Google Ads explicados em linguagem simples.",
+      "es": "Meta Ads y Google Ads explicados en lenguaje simple.",
+      "en": "Meta Ads and Google Ads explained in simple language.",
+      "it": "Meta Ads e Google Ads spiegati in linguaggio semplice."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#0369a1",
+    "cor_secundaria": "#38bdf8",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 10,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,82 @@
+{
+  "numero": 15,
+  "slug": "corrida-do-zero",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "footprints",
+  "destaque": false,
+  "nomes": {
+    "pt": "Corrida do Zero",
+    "es": "Correr desde Cero",
+    "en": "Run from Zero",
+    "it": "Corsa da Zero"
+  },
+  "descricoes": {
+    "pt": "Do sofá aos primeiros 5 km com plano semanal guiado.",
+    "es": "Del sofá a tus primeros 5 km con un plan semanal guiado.",
+    "en": "From the couch to your first 5K with a guided weekly plan.",
+    "it": "Dal divano ai tuoi primi 5 km con un piano settimanale guidato."
+  },
+  "modulos": 5,
+  "aulas": 9,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 5 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Corrida do Zero",
+      "es": "Correr desde Cero",
+      "en": "Run from Zero",
+      "it": "Corsa da Zero"
+    },
+    "subtitulo": {
+      "pt": "Do sofá aos primeiros 5 km com plano semanal guiado.",
+      "es": "Del sofá a tus primeros 5 km con un plan semanal guiado.",
+      "en": "From the couch to your first 5K with a guided weekly plan.",
+      "it": "Dal divano ai tuoi primi 5 km con un piano settimanale guidato."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#b91c1c",
+    "cor_secundaria": "#fca5a5",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 9,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

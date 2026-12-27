@@ -1,0 +1,82 @@
+{
+  "numero": 22,
+  "slug": "paes-artesanais",
+  "categoria": "Culinária",
+  "categoria_por_idioma": {
+    "pt": "Culinária",
+    "es": "Cocina",
+    "en": "Cooking",
+    "it": "Cucina"
+  },
+  "icone": "wheat",
+  "destaque": false,
+  "nomes": {
+    "pt": "Pães Artesanais",
+    "es": "Panes Artesanales",
+    "en": "Artisan Breads",
+    "it": "Pani Artigianali"
+  },
+  "descricoes": {
+    "pt": "Fermentação, massas e pães de padaria feitos em casa.",
+    "es": "Fermentación, masas y panes de panadería hechos en casa.",
+    "en": "Fermentation, doughs and bakery-style breads made at home.",
+    "it": "Fermentazione, impasti e pani da forno fatti in casa."
+  },
+  "modulos": 3,
+  "aulas": 9,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-2.webp célula 3 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Pães Artesanais",
+      "es": "Panes Artesanales",
+      "en": "Artisan Breads",
+      "it": "Pani Artigianali"
+    },
+    "subtitulo": {
+      "pt": "Fermentação, massas e pães de padaria feitos em casa.",
+      "es": "Fermentación, masas y panes de panadería hechos en casa.",
+      "en": "Fermentation, doughs and bakery-style breads made at home.",
+      "it": "Fermentazione, impasti e pani da forno fatti in casa."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#a16207",
+    "cor_secundaria": "#fde68a",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 9,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

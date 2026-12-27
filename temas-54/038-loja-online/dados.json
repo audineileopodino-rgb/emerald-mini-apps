@@ -1,0 +1,84 @@
+{
+  "numero": 38,
+  "slug": "loja-online",
+  "categoria": "Renda e marketing",
+  "categoria_por_idioma": {
+    "pt": "Renda e marketing",
+    "es": "Ingresos y marketing",
+    "en": "Income & marketing",
+    "it": "Reddito e marketing"
+  },
+  "icone": "store",
+  "destaque": false,
+  "nomes": {
+    "pt": "Loja Online do Zero",
+    "es": "Tienda Online desde Cero",
+    "en": "Online Store from Zero",
+    "it": "Negozio Online da Zero"
+  },
+  "descricoes": {
+    "pt": "Monte sua loja, cadastre produtos e faça a primeira venda.",
+    "es": "Arma tu tienda, registra productos y haz tu primera venta.",
+    "en": "Set up your store, add products and make your first sale.",
+    "it": "Apri il tuo negozio, aggiungi prodotti e fai la prima vendita."
+  },
+  "modulos": 4,
+  "aulas": 11,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-4.webp célula 1 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Loja Online do Zero",
+      "es": "Tienda Online desde Cero",
+      "en": "Online Store from Zero",
+      "it": "Negozio Online da Zero"
+    },
+    "subtitulo": {
+      "pt": "Monte sua loja, cadastre produtos e faça a primeira venda.",
+      "es": "Arma tu tienda, registra productos y haz tu primera venta.",
+      "en": "Set up your store, add products and make your first sale.",
+      "it": "Apri il tuo negozio, aggiungi prodotti e fai la prima vendita."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#ea580c",
+    "cor_secundaria": "#ffedd5",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 11,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

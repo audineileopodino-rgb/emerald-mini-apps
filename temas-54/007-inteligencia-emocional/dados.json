@@ -1,0 +1,88 @@
+{
+  "numero": 7,
+  "slug": "inteligencia-emocional",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "heart",
+  "destaque": false,
+  "nomes": {
+    "pt": "Inteligência Emocional",
+    "es": "Inteligencia Emocional",
+    "en": "Emotional Intelligence",
+    "it": "Intelligenza Emotiva"
+  },
+  "descricoes": {
+    "pt": "Entenda suas emoções e responda com calma em qualquer situação.",
+    "es": "Entiende tus emociones y responde con calma en cualquier situación.",
+    "en": "Understand your emotions and respond calmly in any situation.",
+    "it": "Capisci le tue emozioni e rispondi con calma in ogni situazione."
+  },
+  "modulos": 3,
+  "aulas": 15,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 6 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Inteligência Emocional",
+      "es": "Inteligencia Emocional",
+      "en": "Emotional Intelligence",
+      "it": "Intelligenza Emotiva"
+    },
+    "subtitulo": {
+      "pt": "Entenda suas emoções e responda com calma em qualquer situação.",
+      "es": "Entiende tus emociones y responde con calma en cualquier situación.",
+      "en": "Understand your emotions and respond calmly in any situation.",
+      "it": "Capisci le tue emozioni e rispondi con calma in ogni situazione."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#be185d",
+    "cor_secundaria": "#f9a8d4",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 15,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias",
+        "Conclusão e próximos passos"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,88 @@
+{
+  "numero": 14,
+  "slug": "postura-e-coluna",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "align",
+  "destaque": false,
+  "nomes": {
+    "pt": "Postura e Coluna",
+    "es": "Postura y Columna",
+    "en": "Posture & Spine",
+    "it": "Postura e Schiena"
+  },
+  "descricoes": {
+    "pt": "Exercícios para corrigir a postura e cuidar da coluna.",
+    "es": "Ejercicios para corregir la postura y cuidar tu columna.",
+    "en": "Exercises to fix your posture and take care of your spine.",
+    "it": "Esercizi per correggere la postura e prenderti cura della schiena."
+  },
+  "modulos": 4,
+  "aulas": 15,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 4 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Postura e Coluna",
+      "es": "Postura y Columna",
+      "en": "Posture & Spine",
+      "it": "Postura e Schiena"
+    },
+    "subtitulo": {
+      "pt": "Exercícios para corrigir a postura e cuidar da coluna.",
+      "es": "Ejercicios para corregir la postura y cuidar tu columna.",
+      "en": "Exercises to fix your posture and take care of your spine.",
+      "it": "Esercizi per correggere la postura e prenderti cura della schiena."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#334155",
+    "cor_secundaria": "#94a3b8",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 15,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias",
+        "Conclusão e próximos passos"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,86 @@
+{
+  "numero": 5,
+  "slug": "meditacao-guiada",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "flower",
+  "destaque": false,
+  "nomes": {
+    "pt": "Meditação Guiada",
+    "es": "Meditación Guiada",
+    "en": "Guided Meditation",
+    "it": "Meditazione Guidata"
+  },
+  "descricoes": {
+    "pt": "Meditações curtas para manhã, pausa do dia e noite.",
+    "es": "Meditaciones cortas para la mañana, la pausa del día y la noche.",
+    "en": "Short meditations for the morning, a midday pause and the night.",
+    "it": "Meditazioni brevi per la mattina, la pausa del giorno e la sera."
+  },
+  "modulos": 4,
+  "aulas": 13,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 4 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Meditação Guiada",
+      "es": "Meditación Guiada",
+      "en": "Guided Meditation",
+      "it": "Meditazione Guidata"
+    },
+    "subtitulo": {
+      "pt": "Meditações curtas para manhã, pausa do dia e noite.",
+      "es": "Meditaciones cortas para la mañana, la pausa del día y la noche.",
+      "en": "Short meditations for the morning, a midday pause and the night.",
+      "it": "Meditazioni brevi per la mattina, la pausa del giorno e la sera."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#6d28d9",
+    "cor_secundaria": "#c4b5fd",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 13,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

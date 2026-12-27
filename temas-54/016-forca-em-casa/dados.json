@@ -1,0 +1,83 @@
+{
+  "numero": 16,
+  "slug": "forca-em-casa",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "dumbbell",
+  "destaque": false,
+  "nomes": {
+    "pt": "Força em Casa",
+    "es": "Fuerza en Casa",
+    "en": "Strength at Home",
+    "it": "Forza a Casa"
+  },
+  "descricoes": {
+    "pt": "Musculação com peso do corpo e equipamentos simples.",
+    "es": "Musculación con el peso del cuerpo y equipos simples.",
+    "en": "Strength training with body weight and simple equipment.",
+    "it": "Allenamento di forza con il peso del corpo e attrezzi semplici."
+  },
+  "modulos": 3,
+  "aulas": 10,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 6 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Força em Casa",
+      "es": "Fuerza en Casa",
+      "en": "Strength at Home",
+      "it": "Forza a Casa"
+    },
+    "subtitulo": {
+      "pt": "Musculação com peso do corpo e equipamentos simples.",
+      "es": "Musculación con el peso del cuerpo y equipos simples.",
+      "en": "Strength training with body weight and simple equipment.",
+      "it": "Allenamento di forza con il peso del corpo e attrezzi semplici."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#1f2937",
+    "cor_secundaria": "#f59e0b",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 10,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

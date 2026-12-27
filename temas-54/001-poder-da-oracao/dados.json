@@ -1,0 +1,82 @@
+{
+  "numero": 1,
+  "slug": "poder-da-oracao",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "sparkles",
+  "destaque": true,
+  "nomes": {
+    "pt": "Poder da Oração",
+    "es": "Poder de la Oración",
+    "en": "Power of Prayer",
+    "it": "Potere della Preghiera"
+  },
+  "descricoes": {
+    "pt": "Orações guiadas, devocionais e plano de 7 dias para fortalecer sua fé.",
+    "es": "Oraciones guiadas, devocionales y plan de 7 días para fortalecer tu fe.",
+    "en": "Guided prayers, devotionals and a 7-day plan to strengthen your faith.",
+    "it": "Preghiere guidate, devozionali e piano di 7 giorni per rafforzare la tua fede."
+  },
+  "modulos": 3,
+  "aulas": 9,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 0 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Poder da Oração",
+      "es": "Poder de la Oración",
+      "en": "Power of Prayer",
+      "it": "Potere della Preghiera"
+    },
+    "subtitulo": {
+      "pt": "Orações guiadas, devocionais e plano de 7 dias para fortalecer sua fé.",
+      "es": "Oraciones guiadas, devocionales y plan de 7 días para fortalecer tu fe.",
+      "en": "Guided prayers, devotionals and a 7-day plan to strengthen your faith.",
+      "it": "Preghiere guidate, devozionali e piano di 7 giorni per rafforzare la tua fede."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#047857",
+    "cor_secundaria": "#c9a227",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 9,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

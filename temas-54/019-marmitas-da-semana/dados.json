@@ -1,0 +1,86 @@
+{
+  "numero": 19,
+  "slug": "marmitas-da-semana",
+  "categoria": "Culinária",
+  "categoria_por_idioma": {
+    "pt": "Culinária",
+    "es": "Cocina",
+    "en": "Cooking",
+    "it": "Cucina"
+  },
+  "icone": "utensils",
+  "destaque": false,
+  "nomes": {
+    "pt": "Marmitas da Semana",
+    "es": "Comidas de la Semana",
+    "en": "Weekly Meal Prep",
+    "it": "Pasti della Settimana"
+  },
+  "descricoes": {
+    "pt": "Cardápio completo e lista de compras para a semana inteira.",
+    "es": "Menú completo y lista de compras para toda la semana.",
+    "en": "A complete menu and shopping list for the whole week.",
+    "it": "Menu completo e lista della spesa per tutta la settimana."
+  },
+  "modulos": 3,
+  "aulas": 13,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-2.webp célula 0 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Marmitas da Semana",
+      "es": "Comidas de la Semana",
+      "en": "Weekly Meal Prep",
+      "it": "Pasti della Settimana"
+    },
+    "subtitulo": {
+      "pt": "Cardápio completo e lista de compras para a semana inteira.",
+      "es": "Menú completo y lista de compras para toda la semana.",
+      "en": "A complete menu and shopping list for the whole week.",
+      "it": "Menu completo e lista della spesa per tutta la settimana."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#c2410c",
+    "cor_secundaria": "#fdba74",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 13,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

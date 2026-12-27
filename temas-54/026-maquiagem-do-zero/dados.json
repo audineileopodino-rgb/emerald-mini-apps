@@ -1,0 +1,86 @@
+{
+  "numero": 26,
+  "slug": "maquiagem-do-zero",
+  "categoria": "Beleza e profissões",
+  "categoria_por_idioma": {
+    "pt": "Beleza e profissões",
+    "es": "Belleza y profesiones",
+    "en": "Beauty & trades",
+    "it": "Bellezza e professioni"
+  },
+  "icone": "sparkle",
+  "destaque": false,
+  "nomes": {
+    "pt": "Maquiagem do Zero",
+    "es": "Maquillaje desde Cero",
+    "en": "Makeup from Zero",
+    "it": "Trucco da Zero"
+  },
+  "descricoes": {
+    "pt": "Do básico ao glam, com lista de produtos acessíveis.",
+    "es": "De lo básico al glam, con lista de productos accesibles.",
+    "en": "From basic to glam, with a list of affordable products.",
+    "it": "Dal basic al glam, con una lista di prodotti accessibili."
+  },
+  "modulos": 4,
+  "aulas": 13,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-2.webp célula 7 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Maquiagem do Zero",
+      "es": "Maquillaje desde Cero",
+      "en": "Makeup from Zero",
+      "it": "Trucco da Zero"
+    },
+    "subtitulo": {
+      "pt": "Do básico ao glam, com lista de produtos acessíveis.",
+      "es": "De lo básico al glam, con lista de productos accesibles.",
+      "en": "From basic to glam, with a list of affordable products.",
+      "it": "Dal basic al glam, con una lista di prodotti accessibili."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#be185d",
+    "cor_secundaria": "#f472b6",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 13,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,85 @@
+{
+  "numero": 32,
+  "slug": "manicure-lucrativa",
+  "categoria": "Beleza e profissões",
+  "categoria_por_idioma": {
+    "pt": "Beleza e profissões",
+    "es": "Belleza y profesiones",
+    "en": "Beauty & trades",
+    "it": "Bellezza e professioni"
+  },
+  "icone": "hand",
+  "destaque": false,
+  "nomes": {
+    "pt": "Manicure Lucrativa",
+    "es": "Manicura Rentable",
+    "en": "Profitable Manicure",
+    "it": "Manicure Redditizia"
+  },
+  "descricoes": {
+    "pt": "Técnica, precificação e agenda cheia de clientes.",
+    "es": "Técnica, precios y agenda llena de clientes.",
+    "en": "Technique, pricing and a calendar full of clients.",
+    "it": "Tecnica, prezzi e agenda piena di clienti."
+  },
+  "modulos": 4,
+  "aulas": 12,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-3.webp célula 4 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Manicure Lucrativa",
+      "es": "Manicura Rentable",
+      "en": "Profitable Manicure",
+      "it": "Manicure Redditizia"
+    },
+    "subtitulo": {
+      "pt": "Técnica, precificação e agenda cheia de clientes.",
+      "es": "Técnica, precios y agenda llena de clientes.",
+      "en": "Technique, pricing and a calendar full of clients.",
+      "it": "Tecnica, prezzi e agenda piena di clienti."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#e11d48",
+    "cor_secundaria": "#fda4af",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 12,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

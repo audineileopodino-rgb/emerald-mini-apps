@@ -1,0 +1,88 @@
+{
+  "numero": 28,
+  "slug": "cabelo-em-casa",
+  "categoria": "Beleza e profissões",
+  "categoria_por_idioma": {
+    "pt": "Beleza e profissões",
+    "es": "Belleza y profesiones",
+    "en": "Beauty & trades",
+    "it": "Bellezza e professioni"
+  },
+  "icone": "scissors",
+  "destaque": false,
+  "nomes": {
+    "pt": "Cabelo em Casa",
+    "es": "Cabello en Casa",
+    "en": "Hair at Home",
+    "it": "Capelli a Casa"
+  },
+  "descricoes": {
+    "pt": "Cronograma capilar, tratamentos e finalização profissional.",
+    "es": "Cronograma capilar, tratamientos y acabado profesional.",
+    "en": "Hair schedule, treatments and a professional finish.",
+    "it": "Programma capelli, trattamenti e finitura professionale."
+  },
+  "modulos": 3,
+  "aulas": 15,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-3.webp célula 0 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Cabelo em Casa",
+      "es": "Cabello en Casa",
+      "en": "Hair at Home",
+      "it": "Capelli a Casa"
+    },
+    "subtitulo": {
+      "pt": "Cronograma capilar, tratamentos e finalização profissional.",
+      "es": "Cronograma capilar, tratamientos y acabado profesional.",
+      "en": "Hair schedule, treatments and a professional finish.",
+      "it": "Programma capelli, trattamenti e finitura professionale."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#9a3412",
+    "cor_secundaria": "#fed7aa",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 15,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias",
+        "Conclusão e próximos passos"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

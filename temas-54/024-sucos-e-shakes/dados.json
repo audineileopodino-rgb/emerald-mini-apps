@@ -1,0 +1,84 @@
+{
+  "numero": 24,
+  "slug": "sucos-e-shakes",
+  "categoria": "Culinária",
+  "categoria_por_idioma": {
+    "pt": "Culinária",
+    "es": "Cocina",
+    "en": "Cooking",
+    "it": "Cucina"
+  },
+  "icone": "cup",
+  "destaque": false,
+  "nomes": {
+    "pt": "Sucos e Shakes",
+    "es": "Jugos y Batidos",
+    "en": "Juices & Shakes",
+    "it": "Succhi e Frullati"
+  },
+  "descricoes": {
+    "pt": "Bebidas nutritivas para energia, pele e disposição.",
+    "es": "Bebidas nutritivas para energía, piel y disposición.",
+    "en": "Nutritious drinks for energy, skin and vitality.",
+    "it": "Bevande nutrienti per energia, pelle e vitalità."
+  },
+  "modulos": 5,
+  "aulas": 11,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-2.webp célula 5 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Sucos e Shakes",
+      "es": "Jugos y Batidos",
+      "en": "Juices & Shakes",
+      "it": "Succhi e Frullati"
+    },
+    "subtitulo": {
+      "pt": "Bebidas nutritivas para energia, pele e disposição.",
+      "es": "Bebidas nutritivas para energía, piel y disposición.",
+      "en": "Nutritious drinks for energy, skin and vitality.",
+      "it": "Bevande nutrienti per energia, pelle e vitalità."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#0891b2",
+    "cor_secundaria": "#a5f3fc",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 11,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

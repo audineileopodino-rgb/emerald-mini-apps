@@ -1,0 +1,85 @@
+{
+  "numero": 4,
+  "slug": "gratidao-diaria",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "sun",
+  "destaque": false,
+  "nomes": {
+    "pt": "Gratidão Diária",
+    "es": "Gratitud Diaria",
+    "en": "Daily Gratitude",
+    "it": "Gratitudine Quotidiana"
+  },
+  "descricoes": {
+    "pt": "Um exercício de gratidão por dia, com diário guiado no celular.",
+    "es": "Un ejercicio de gratitud por día, con diario guiado en tu celular.",
+    "en": "One gratitude exercise a day, with a guided journal on your phone.",
+    "it": "Un esercizio di gratitudine al giorno, con diario guidato sul cellulare."
+  },
+  "modulos": 3,
+  "aulas": 12,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 3 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Gratidão Diária",
+      "es": "Gratitud Diaria",
+      "en": "Daily Gratitude",
+      "it": "Gratitudine Quotidiana"
+    },
+    "subtitulo": {
+      "pt": "Um exercício de gratidão por dia, com diário guiado no celular.",
+      "es": "Un ejercicio de gratitud por día, con diario guiado en tu celular.",
+      "en": "One gratitude exercise a day, with a guided journal on your phone.",
+      "it": "Un esercizio di gratitudine al giorno, con diario guidato sul cellulare."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#b45309",
+    "cor_secundaria": "#fbbf24",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 12,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

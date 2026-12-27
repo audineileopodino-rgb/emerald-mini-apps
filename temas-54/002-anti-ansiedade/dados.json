@@ -1,0 +1,83 @@
+{
+  "numero": 2,
+  "slug": "anti-ansiedade",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "leaf",
+  "destaque": false,
+  "nomes": {
+    "pt": "Anti-Ansiedade",
+    "es": "Anti-Ansiedad",
+    "en": "Calm Mind",
+    "it": "Anti-Ansia"
+  },
+  "descricoes": {
+    "pt": "Respiração, áudios guiados e exercícios para acalmar a mente.",
+    "es": "Respiración, audios guiados y ejercicios para calmar la mente.",
+    "en": "Breathing, guided audios and exercises to calm your mind.",
+    "it": "Respirazione, audio guidati ed esercizi per calmare la mente."
+  },
+  "modulos": 4,
+  "aulas": 10,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 1 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Anti-Ansiedade",
+      "es": "Anti-Ansiedad",
+      "en": "Calm Mind",
+      "it": "Anti-Ansia"
+    },
+    "subtitulo": {
+      "pt": "Respiração, áudios guiados e exercícios para acalmar a mente.",
+      "es": "Respiración, audios guiados y ejercicios para calmar la mente.",
+      "en": "Breathing, guided audios and exercises to calm your mind.",
+      "it": "Respirazione, audio guidati ed esercizi per calmare la mente."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#0f766e",
+    "cor_secundaria": "#5eead4",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 10,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

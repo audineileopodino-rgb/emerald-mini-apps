@@ -1,0 +1,86 @@
+{
+  "numero": 33,
+  "slug": "fotografia-celular",
+  "categoria": "Beleza e profissões",
+  "categoria_por_idioma": {
+    "pt": "Beleza e profissões",
+    "es": "Belleza y profesiones",
+    "en": "Beauty & trades",
+    "it": "Bellezza e professioni"
+  },
+  "icone": "camera",
+  "destaque": false,
+  "nomes": {
+    "pt": "Fotografia com Celular",
+    "es": "Fotografía con Celular",
+    "en": "Phone Photography",
+    "it": "Fotografia con il Cellulare"
+  },
+  "descricoes": {
+    "pt": "Fotos profissionais usando só o seu celular.",
+    "es": "Fotos profesionales usando solo tu celular.",
+    "en": "Professional photos using only your phone.",
+    "it": "Foto professionali usando solo il tuo cellulare."
+  },
+  "modulos": 5,
+  "aulas": 13,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-3.webp célula 5 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Fotografia com Celular",
+      "es": "Fotografía con Celular",
+      "en": "Phone Photography",
+      "it": "Fotografia con il Cellulare"
+    },
+    "subtitulo": {
+      "pt": "Fotos profissionais usando só o seu celular.",
+      "es": "Fotos profesionales usando solo tu celular.",
+      "en": "Professional photos using only your phone.",
+      "it": "Foto professionali usando solo il tuo cellulare."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#1d4ed8",
+    "cor_secundaria": "#93c5fd",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 13,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

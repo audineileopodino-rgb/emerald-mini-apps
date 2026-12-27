@@ -1,0 +1,82 @@
+{
+  "numero": 8,
+  "slug": "mente-prospera",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "gem",
+  "destaque": false,
+  "nomes": {
+    "pt": "Mente Próspera",
+    "es": "Mente Próspera",
+    "en": "Prosperous Mind",
+    "it": "Mente Prospera"
+  },
+  "descricoes": {
+    "pt": "Mentalidade, hábitos e decisões de quem constrói prosperidade.",
+    "es": "Mentalidad, hábitos y decisiones de quien construye prosperidad.",
+    "en": "The mindset, habits and decisions of people who build prosperity.",
+    "it": "Mentalità, abitudini e decisioni di chi costruisce prosperità."
+  },
+  "modulos": 4,
+  "aulas": 9,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 7 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Mente Próspera",
+      "es": "Mente Próspera",
+      "en": "Prosperous Mind",
+      "it": "Mente Prospera"
+    },
+    "subtitulo": {
+      "pt": "Mentalidade, hábitos e decisões de quem constrói prosperidade.",
+      "es": "Mentalidad, hábitos y decisiones de quien construye prosperidad.",
+      "en": "The mindset, habits and decisions of people who build prosperity.",
+      "it": "Mentalità, abitudini e decisioni di chi costruisce prosperità."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#047857",
+    "cor_secundaria": "#f59e0b",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 9,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

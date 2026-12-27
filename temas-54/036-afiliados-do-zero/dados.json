@@ -1,0 +1,82 @@
+{
+  "numero": 36,
+  "slug": "afiliados-do-zero",
+  "categoria": "Renda e marketing",
+  "categoria_por_idioma": {
+    "pt": "Renda e marketing",
+    "es": "Ingresos y marketing",
+    "en": "Income & marketing",
+    "it": "Reddito e marketing"
+  },
+  "icone": "link",
+  "destaque": false,
+  "nomes": {
+    "pt": "Afiliados do Zero",
+    "es": "Afiliados desde Cero",
+    "en": "Affiliates from Zero",
+    "it": "Affiliazioni da Zero"
+  },
+  "descricoes": {
+    "pt": "Primeiros passos para vender produtos de terceiros.",
+    "es": "Primeros pasos para vender productos de terceros.",
+    "en": "First steps to sell other people's products.",
+    "it": "Primi passi per vendere prodotti di altri."
+  },
+  "modulos": 5,
+  "aulas": 9,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-3.webp célula 8 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Afiliados do Zero",
+      "es": "Afiliados desde Cero",
+      "en": "Affiliates from Zero",
+      "it": "Affiliazioni da Zero"
+    },
+    "subtitulo": {
+      "pt": "Primeiros passos para vender produtos de terceiros.",
+      "es": "Primeros pasos para vender productos de terceros.",
+      "en": "First steps to sell other people's products.",
+      "it": "Primi passi per vendere prodotti di altri."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#7c3aed",
+    "cor_secundaria": "#c4b5fd",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 9,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

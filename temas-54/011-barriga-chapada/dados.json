@@ -1,0 +1,85 @@
+{
+  "numero": 11,
+  "slug": "barriga-chapada",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "flame",
+  "destaque": false,
+  "nomes": {
+    "pt": "Barriga Chapada",
+    "es": "Abdomen Plano",
+    "en": "Flat Belly",
+    "it": "Pancia Piatta"
+  },
+  "descricoes": {
+    "pt": "Plano de exercícios e hábitos para reduzir medidas com saúde.",
+    "es": "Plan de ejercicios y hábitos para reducir medidas con salud.",
+    "en": "An exercise and habits plan to slim down in a healthy way.",
+    "it": "Piano di esercizi e abitudini per ridurre le misure in modo sano."
+  },
+  "modulos": 4,
+  "aulas": 12,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 1 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Barriga Chapada",
+      "es": "Abdomen Plano",
+      "en": "Flat Belly",
+      "it": "Pancia Piatta"
+    },
+    "subtitulo": {
+      "pt": "Plano de exercícios e hábitos para reduzir medidas com saúde.",
+      "es": "Plan de ejercicios y hábitos para reducir medidas con salud.",
+      "en": "An exercise and habits plan to slim down in a healthy way.",
+      "it": "Piano di esercizi e abitudini per ridurre le misure in modo sano."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#ea580c",
+    "cor_secundaria": "#facc15",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 12,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

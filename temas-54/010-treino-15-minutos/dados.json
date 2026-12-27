@@ -1,0 +1,84 @@
+{
+  "numero": 10,
+  "slug": "treino-15-minutos",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "timer",
+  "destaque": false,
+  "nomes": {
+    "pt": "Treino em 15 Minutos",
+    "es": "Entrenamiento en 15 Minutos",
+    "en": "15-Minute Workout",
+    "it": "Allenamento in 15 Minuti"
+  },
+  "descricoes": {
+    "pt": "Treinos rápidos e completos para dias corridos.",
+    "es": "Entrenamientos rápidos y completos para días corridos.",
+    "en": "Fast, complete workouts for busy days.",
+    "it": "Allenamenti rapidi e completi per le giornate piene."
+  },
+  "modulos": 3,
+  "aulas": 11,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 0 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Treino em 15 Minutos",
+      "es": "Entrenamiento en 15 Minutos",
+      "en": "15-Minute Workout",
+      "it": "Allenamento in 15 Minuti"
+    },
+    "subtitulo": {
+      "pt": "Treinos rápidos e completos para dias corridos.",
+      "es": "Entrenamientos rápidos y completos para días corridos.",
+      "en": "Fast, complete workouts for busy days.",
+      "it": "Allenamenti rapidi e completi per le giornate piene."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#dc2626",
+    "cor_secundaria": "#fb923c",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 11,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

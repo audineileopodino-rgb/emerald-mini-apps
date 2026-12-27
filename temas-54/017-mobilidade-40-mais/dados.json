@@ -1,0 +1,84 @@
+{
+  "numero": 17,
+  "slug": "mobilidade-40-mais",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "heart-pulse",
+  "destaque": false,
+  "nomes": {
+    "pt": "Mobilidade 40+",
+    "es": "Movilidad 40+",
+    "en": "Mobility 40+",
+    "it": "Mobilità 40+"
+  },
+  "descricoes": {
+    "pt": "Movimento, equilíbrio e energia para viver bem depois dos 40.",
+    "es": "Movimiento, equilibrio y energía para vivir bien después de los 40.",
+    "en": "Movement, balance and energy to live well after 40.",
+    "it": "Movimento, equilibrio ed energia per vivere bene dopo i 40."
+  },
+  "modulos": 4,
+  "aulas": 11,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 7 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Mobilidade 40+",
+      "es": "Movilidad 40+",
+      "en": "Mobility 40+",
+      "it": "Mobilità 40+"
+    },
+    "subtitulo": {
+      "pt": "Movimento, equilíbrio e energia para viver bem depois dos 40.",
+      "es": "Movimiento, equilibrio y energía para vivir bien después de los 40.",
+      "en": "Movement, balance and energy to live well after 40.",
+      "it": "Movimento, equilibrio ed energia per vivere bene dopo i 40."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#0f766e",
+    "cor_secundaria": "#2dd4bf",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 11,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

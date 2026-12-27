@@ -1,0 +1,88 @@
+{
+  "numero": 35,
+  "slug": "vendas-no-whatsapp",
+  "categoria": "Renda e marketing",
+  "categoria_por_idioma": {
+    "pt": "Renda e marketing",
+    "es": "Ingresos y marketing",
+    "en": "Income & marketing",
+    "it": "Reddito e marketing"
+  },
+  "icone": "message",
+  "destaque": false,
+  "nomes": {
+    "pt": "Vendas no WhatsApp",
+    "es": "Ventas por WhatsApp",
+    "en": "WhatsApp Sales",
+    "it": "Vendite su WhatsApp"
+  },
+  "descricoes": {
+    "pt": "Scripts e rotina para vender todos os dias no WhatsApp.",
+    "es": "Guiones y rutina para vender todos los días por WhatsApp.",
+    "en": "Scripts and a routine to sell every day on WhatsApp.",
+    "it": "Script e routine per vendere ogni giorno su WhatsApp."
+  },
+  "modulos": 4,
+  "aulas": 15,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-3.webp célula 7 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Vendas no WhatsApp",
+      "es": "Ventas por WhatsApp",
+      "en": "WhatsApp Sales",
+      "it": "Vendite su WhatsApp"
+    },
+    "subtitulo": {
+      "pt": "Scripts e rotina para vender todos os dias no WhatsApp.",
+      "es": "Guiones y rutina para vender todos los días por WhatsApp.",
+      "en": "Scripts and a routine to sell every day on WhatsApp.",
+      "it": "Script e routine per vendere ogni giorno su WhatsApp."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#16a34a",
+    "cor_secundaria": "#4ade80",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 15,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias",
+        "Conclusão e próximos passos"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

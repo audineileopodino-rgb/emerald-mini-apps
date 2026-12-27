@@ -1,0 +1,87 @@
+{
+  "numero": 13,
+  "slug": "alongamento-diario",
+  "categoria": "Saúde e forma",
+  "categoria_por_idioma": {
+    "pt": "Saúde e forma",
+    "es": "Salud y forma",
+    "en": "Health & fitness",
+    "it": "Salute e forma"
+  },
+  "icone": "move",
+  "destaque": false,
+  "nomes": {
+    "pt": "Alongamento Diário",
+    "es": "Estiramiento Diario",
+    "en": "Daily Stretching",
+    "it": "Stretching Quotidiano"
+  },
+  "descricoes": {
+    "pt": "10 minutos por dia para soltar o corpo e aliviar tensões.",
+    "es": "10 minutos por día para soltar el cuerpo y aliviar tensiones.",
+    "en": "10 minutes a day to loosen your body and ease tension.",
+    "it": "10 minuti al giorno per sciogliere il corpo e alleviare le tensioni."
+  },
+  "modulos": 3,
+  "aulas": 14,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-1.webp célula 3 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Alongamento Diário",
+      "es": "Estiramiento Diario",
+      "en": "Daily Stretching",
+      "it": "Stretching Quotidiano"
+    },
+    "subtitulo": {
+      "pt": "10 minutos por dia para soltar o corpo e aliviar tensões.",
+      "es": "10 minutos por día para soltar el cuerpo y aliviar tensiones.",
+      "en": "10 minutes a day to loosen your body and ease tension.",
+      "it": "10 minuti al giorno per sciogliere il corpo e alleviare le tensioni."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#0369a1",
+    "cor_secundaria": "#7dd3fc",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 14,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

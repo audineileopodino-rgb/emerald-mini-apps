@@ -1,0 +1,84 @@
+{
+  "numero": 3,
+  "slug": "sono-profundo",
+  "categoria": "Mente e espiritualidade",
+  "categoria_por_idioma": {
+    "pt": "Mente e espiritualidade",
+    "es": "Mente y espiritualidad",
+    "en": "Mind & spirituality",
+    "it": "Mente e spiritualità"
+  },
+  "icone": "moon",
+  "destaque": false,
+  "nomes": {
+    "pt": "Sono Profundo",
+    "es": "Sueño Profundo",
+    "en": "Deep Sleep",
+    "it": "Sonno Profondo"
+  },
+  "descricoes": {
+    "pt": "Rotina da noite e áudios para dormir bem e acordar renovado.",
+    "es": "Rutina de la noche y audios para dormir bien y despertar renovado.",
+    "en": "A nighttime routine and audios to sleep well and wake up renewed.",
+    "it": "Routine della sera e audio per dormire bene e svegliarti rigenerato."
+  },
+  "modulos": 5,
+  "aulas": 11,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-0.webp célula 2 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Sono Profundo",
+      "es": "Sueño Profundo",
+      "en": "Deep Sleep",
+      "it": "Sonno Profondo"
+    },
+    "subtitulo": {
+      "pt": "Rotina da noite e áudios para dormir bem e acordar renovado.",
+      "es": "Rutina de la noche y audios para dormir bien y despertar renovado.",
+      "en": "A nighttime routine and audios to sleep well and wake up renewed.",
+      "it": "Routine della sera e audio per dormire bene e svegliarti rigenerato."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#1e3a5f",
+    "cor_secundaria": "#7dd3fc",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 11,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}
