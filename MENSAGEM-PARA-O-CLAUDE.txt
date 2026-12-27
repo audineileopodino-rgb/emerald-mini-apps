@@ -1,0 +1,49 @@
+Claude, quero implantar dentro da Emerald Agency o módulo "Emerald Mini Apps",
+do jeito que está no pacote em anexo (emerald-mini-apps-emerald-agency-para-o-claude.zip).
+
+Abre o README.md da raiz do zip primeiro: ele tem o mapa completo do pacote.
+Depois lê ESPECIFICACAO-PARA-O-CLAUDE.md e REGRAS-E-PRECOS.md, e navega pelo
+código do painel em painel-codigo-fonte/ antes de programar.
+
+O pacote traz tudo pronto e aprovado pelo dono:
+- Painel completo: 20 telas no menu (Início, catálogo, Meus Apps, Editor com 13
+  seções, Gerar Página, Minhas Páginas, Funil, Criativos, Materiais, Assinantes,
+  Campanha com IA, Treinamento rápido, Bastidores ao Vivo, Comunidade, Sua
+  Opinião, Guia, Produtos Premium, Os 15 Agentes, Ajuda, Minha Conta), seletor
+  de idioma PT/ES/EN/IT, sair da conta e rodapé legal com CNPJ.
+- 54 temas com capa cinematográfica própria (pasta temas-54/, uma pasta por tema
+  com dados.json de campos editáveis padronizados + capa.webp), 216 versões nos
+  4 idiomas, 432 criativos, 648 materiais.
+- Aulas, áudios e legendas nos 4 idiomas (pasta aulas-audios-legendas/):
+  treinamento 1 principal + 4 opcionais com roteiro, legenda SRT/VTT e MP3
+  montado; 616 trechos de narração catalogados; estrutura das aulas dos 54
+  mini apps.
+- Vídeo da apresentadora falando a aula principal em português (58,38 s,
+  aprovado pelo dono), em painel-codigo-fonte/client/src/assets/
+  presenter-principal-pt.mp4, com roteiro e tempos em apresentadora/.
+- Fichas de treinamento dos 15 agentes (papel, regras, padrão, exemplos) em
+  agentes-15/fichas-15-agentes-emerald-agency.md, exatamente como foram
+  criadas: instala do jeito que estão, sem retreinar do zero.
+
+Sua tarefa: botão "Emerald Mini Apps" no menu principal da plataforma abrindo
+esse painel, com login, banco, pagamento, créditos e conexões reais. O que no
+protótipo é demonstração/simulação, na plataforma nasce de verdade.
+
+Regras firmes:
+- Marca Emerald Agency, NÃO é white-label: o cliente paga assinatura/créditos
+  para usar a plataforma; ele personaliza só o mini app dele para revender.
+- Nunca mostrar qual modelo/fornecedor de IA trabalha por trás.
+- Assinatura com créditos, tabela fechada: R$ 47/1.000, R$ 97/3.000,
+  R$ 197/8.000 créditos, pacote extra R$ 29/500; crédito custa US$ 0,01.
+  Custos: criar app 100, página 50, ajuste 10, roteiro/copy 5, imagem 15,
+  vídeo 30s 200. Custo mostrado antes de gerar; nunca ilimitado. Não vender a
+  prateleira inteira: o cliente vende um mini app por vez (ex. R$ 27) no
+  checkout dele e fica com 100% da venda dele.
+- 4 idiomas sem mistura: escolhido um, tudo nele, inclusive áudios e legendas.
+- Campanha nunca sobe gastando sem o cliente aprovar orçamento e criativo.
+- Rodapé em todas as telas: Política de Privacidade, Termos de Uso,
+  emeraldperfect.vendas@gmail.com, Desenvolvido por Emerald Perfect Technology,
+  CNPJ 57.601.632/0001-28, software proprietário, todos os direitos reservados,
+  © 2026 Emerald Agency.
+- Conteúdo 100% original; preço consistente; nenhum placeholder publicado;
+  depoimento só real.
