@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:11,010
+A funnel is simple: after the customer buys, you offer an extra product that fits. That is the upsell. If they decline, a smaller offer appears: the downsell.
+
+2
+00:00:11,010 --> 00:00:19,050
+You do not need to build anything by hand. The artificial intelligence suggests the right products for each stage, based on your theme.
+
+3
+00:00:19,050 --> 00:00:27,200
+Review the offers, approve, and the funnel starts working on its own in every sale, increasing the value of each customer.

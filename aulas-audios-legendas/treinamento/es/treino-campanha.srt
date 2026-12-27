@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:10,360
+El píxel es un código que avisa a Meta y a Google quién visitó, quién llegó al checkout y quién compró. Eso es lo que hace que el anuncio encuentre más compradores.
+
+2
+00:00:10,360 --> 00:00:20,530
+En la pantalla Campaña con IA, la inteligencia artificial crea el píxel, lo instala en la página y arma la campaña entera: público, presupuesto y creativos.
+
+3
+00:00:20,530 --> 00:00:30,660
+Revisas el resumen y solo apruebas si está todo correcto. Nada se gasta sin tu aprobación. Después, sigue impresiones, clics y ventas todos los días.

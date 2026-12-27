@@ -1,0 +1,10 @@
+Campaign and pixel with AI (English (US))
+
+[Optional lesson] Pixel, no mystery
+A pixel is a code that tells Meta and Google who visited, who reached checkout and who bought. That is what makes the ad find more buyers.
+
+[Automatic] The AI builds the campaign
+On the Campaign with AI screen, the artificial intelligence creates the pixel, installs it on the page and builds the whole campaign: audience, budget and creatives.
+
+[Approve] Nothing is spent without you
+You review the summary and only approve if everything is right. Nothing is spent without your approval. Then track impressions, clicks and sales every day.
