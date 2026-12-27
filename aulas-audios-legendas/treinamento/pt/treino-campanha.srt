@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:09,070
+Pixel é um código que avisa o Meta e o Google quem visitou, quem chegou ao checkout e quem comprou. É isso que faz o anúncio encontrar mais compradores.
+
+2
+00:00:09,070 --> 00:00:18,400
+Na tela Campanha com IA, a inteligência artificial cria o pixel, instala na página e monta a campanha inteira: público, orçamento e criativos.
+
+3
+00:00:18,400 --> 00:00:27,350
+Você confere o resumo e só aprova se estiver tudo certo. Nada gasta sem a sua aprovação. Depois, acompanhe impressões, cliques e vendas todo dia.

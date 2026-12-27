@@ -1,0 +1,1327 @@
+{
+  "aulas": 5,
+  "idiomas": [
+    "pt",
+    "es",
+    "en",
+    "it"
+  ],
+  "principal_pt": "vídeo da apresentadora (58,38 s)",
+  "demais": "apresentadora fixa piscando (sem mexer a boca) + narração MP3 + legenda",
+  "treinamento": [
+    {
+      "id": "treino-principal",
+      "tipo": "principal",
+      "titulos": {
+        "pt": "Como funciona a Emerald Mini Apps",
+        "es": "Cómo funciona Emerald Mini Apps",
+        "en": "How Emerald Mini Apps works",
+        "it": "Come funziona Emerald Mini Apps"
+      },
+      "descricoes": {
+        "pt": "A única aula que você precisa: escolher o tema, a IA faz tudo e você aprova a campanha.",
+        "es": "La única lección que necesitas: eliges el tema, la IA hace todo y tú apruebas la campaña.",
+        "en": "The only lesson you need: pick the theme, the AI does everything and you approve the campaign.",
+        "it": "L'unica lezione che ti serve: scegli il tema, l'IA fa tutto e tu approvi la campagna."
+      },
+      "idiomas": {
+        "pt": {
+          "duracao_segundos": 58.38,
+          "audio_mp3": null,
+          "video": "painel-codigo-fonte/client/src/assets/presenter-principal-pt.mp4",
+          "legenda_srt": "aulas-audios-legendas/treinamento/pt/treino-principal.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/pt/treino-principal.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/pt/treino-principal.txt",
+          "cenas": [
+            {
+              "inicio": 0,
+              "fim": 16.97,
+              "kicker": "Aula principal",
+              "titulo": "Você escolhe, a IA faz, você aprova",
+              "topicos": [
+                "Tudo automático por aqui",
+                "Três passos simples",
+                "Você só confere e aprova"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-principal-1"
+              ],
+              "texto": "Bem-vindo à Emerald Mini Apps. Como tudo aqui é automático, esta é a única aula que você precisa assistir. São três passos simples: você escolhe o tema, a inteligência artificial faz tudo, e você aprova."
+            },
+            {
+              "inicio": 16.97,
+              "fim": 29.25,
+              "kicker": "Passo 1 de 3",
+              "titulo": "Escolha o tema",
+              "topicos": [
+                "Temas prontos no catálogo",
+                "Português, espanhol, inglês e italiano",
+                "Aulas, quiz e progresso inclusos"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-principal-2"
+              ],
+              "texto": "Passo um: escolha o tema. No catálogo, toque no assunto que combina com você. São temas prontos em português, espanhol, inglês e italiano, com aulas, quiz e progresso do cliente."
+            },
+            {
+              "inicio": 29.25,
+              "fim": 42.03,
+              "kicker": "Passo 2 de 3",
+              "titulo": "A IA faz tudo",
+              "topicos": [
+                "Sua marca aplicada",
+                "Página e funil escritos",
+                "Criativos preparados"
+              ],
+              "icone": "wand",
+              "trechos": [
+                "treino-principal-3"
+              ],
+              "texto": "Passo dois: a inteligência artificial faz tudo. Ela coloca a sua marca, escreve a página, monta o funil e prepara os criativos. Você só confere e troca o que quiser."
+            },
+            {
+              "inicio": 42.03,
+              "fim": 58.38,
+              "kicker": "Passo 3 de 3",
+              "titulo": "Aprove a campanha",
+              "topicos": [
+                "Pixel criado e instalado",
+                "Você aprova o orçamento",
+                "É só acompanhar as vendas"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-principal-4"
+              ],
+              "texto": "Passo três: aprove a campanha. A inteligência artificial cria e instala o pixel, e monta o anúncio. Você confere o resumo, aprova o orçamento, e pronto: é só acompanhar as vendas. Se quiser detalhe, as aulas opcionais abaixo são curtinhas."
+            }
+          ]
+        },
+        "es": {
+          "duracao_segundos": 54.93,
+          "audio_mp3": "aulas-audios-legendas/treinamento/es/treino-principal.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/es/treino-principal.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/es/treino-principal.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/es/treino-principal.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 12.95,
+              "kicker": "Lección principal",
+              "titulo": "Tú eliges, la IA hace, tú apruebas",
+              "topicos": [
+                "Todo automático por aquí",
+                "Tres pasos simples",
+                "Tú solo revisas y apruebas"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-principal-1"
+              ],
+              "texto": "Te damos la bienvenida a Emerald Mini Apps. Como todo aquí es automático, esta es la única lección que necesitas ver. Son tres pasos simples: eliges el tema, la inteligencia artificial hace todo y tú apruebas."
+            },
+            {
+              "inicio": 12.95,
+              "fim": 26.09,
+              "kicker": "Paso 1 de 3",
+              "titulo": "Elige el tema",
+              "topicos": [
+                "Temas listos en el catálogo",
+                "Portugués, español, inglés e italiano",
+                "Lecciones, quiz y progreso incluidos"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-principal-2"
+              ],
+              "texto": "Paso uno: elige el tema. En el catálogo, toca el asunto que combina contigo. Son temas listos en portugués, español, inglés e italiano, ya con lecciones, quiz y seguimiento del progreso del cliente."
+            },
+            {
+              "inicio": 26.09,
+              "fim": 38.66,
+              "kicker": "Paso 2 de 3",
+              "titulo": "La IA hace todo",
+              "topicos": [
+                "Tu marca aplicada",
+                "Página y embudo escritos",
+                "Creativos preparados"
+              ],
+              "icone": "wand",
+              "trechos": [
+                "treino-principal-3"
+              ],
+              "texto": "Paso dos: la inteligencia artificial hace todo. Coloca tu marca, escribe la página de ventas, arma el embudo de ofertas y prepara los creativos. Tú solo revisas y cambias lo que no combine contigo."
+            },
+            {
+              "inicio": 38.66,
+              "fim": 54.93,
+              "kicker": "Paso 3 de 3",
+              "titulo": "Aprueba la campaña",
+              "topicos": [
+                "Píxel creado e instalado",
+                "Tú apruebas el presupuesto",
+                "Solo queda seguir las ventas"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-principal-4"
+              ],
+              "texto": "Paso tres: aprueba la campaña. La inteligencia artificial crea el píxel, lo instala en la página y arma el anuncio. Revisas el resumen, apruebas el presupuesto y listo: solo queda seguir las ventas. Si quieres detalle, las lecciones opcionales de abajo son cortitas."
+            }
+          ]
+        },
+        "en": {
+          "duracao_segundos": 58.94,
+          "audio_mp3": "aulas-audios-legendas/treinamento/en/treino-principal.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/en/treino-principal.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/en/treino-principal.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/en/treino-principal.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 14.06,
+              "kicker": "Main lesson",
+              "titulo": "You pick, the AI builds, you approve",
+              "topicos": [
+                "Everything is automatic here",
+                "Three simple steps",
+                "You just review and approve"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-principal-1"
+              ],
+              "texto": "Welcome to Emerald Mini Apps. Since everything here is automatic, this is the only lesson you need to watch. There are three simple steps: you pick the theme, the artificial intelligence does everything, and you approve."
+            },
+            {
+              "inicio": 14.06,
+              "fim": 27.32,
+              "kicker": "Step 1 of 3",
+              "titulo": "Pick the theme",
+              "topicos": [
+                "Ready themes in the catalog",
+                "Portuguese, Spanish, English and Italian",
+                "Lessons, quiz and progress included"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-principal-2"
+              ],
+              "texto": "Step one: pick the theme. In the catalog, tap the subject that fits you. The themes are ready in Portuguese, Spanish, English and Italian, already with lessons, a quiz and customer progress tracking."
+            },
+            {
+              "inicio": 27.32,
+              "fim": 41.11,
+              "kicker": "Step 2 of 3",
+              "titulo": "The AI does everything",
+              "topicos": [
+                "Your brand applied",
+                "Page and funnel written",
+                "Creatives prepared"
+              ],
+              "icone": "wand",
+              "trechos": [
+                "treino-principal-3"
+              ],
+              "texto": "Step two: the artificial intelligence does everything. It applies your brand, writes the sales page, builds the offer funnel and prepares the creatives. You just review and change whatever does not fit you."
+            },
+            {
+              "inicio": 41.11,
+              "fim": 58.94,
+              "kicker": "Step 3 of 3",
+              "titulo": "Approve the campaign",
+              "topicos": [
+                "Pixel created and installed",
+                "You approve the budget",
+                "Just track your sales"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-principal-4"
+              ],
+              "texto": "Step three: approve the campaign. The artificial intelligence creates the pixel, installs it on the page and builds the ad. You review the summary, approve the budget, and that is it: just track your sales. If you want detail, the optional lessons below are short."
+            }
+          ]
+        },
+        "it": {
+          "duracao_segundos": 56.12,
+          "audio_mp3": "aulas-audios-legendas/treinamento/it/treino-principal.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/it/treino-principal.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/it/treino-principal.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/it/treino-principal.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 12.57,
+              "kicker": "Lezione principale",
+              "titulo": "Tu scegli, l'IA crea, tu approvi",
+              "topicos": [
+                "Qui è tutto automatico",
+                "Tre passi semplici",
+                "Tu controlli e approvi"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-principal-1"
+              ],
+              "texto": "Benvenuto in Emerald Mini Apps. Siccome qui è tutto automatico, questa è l'unica lezione che devi guardare. Sono tre passi semplici: scegli il tema, l'intelligenza artificiale fa tutto e tu approvi."
+            },
+            {
+              "inicio": 12.57,
+              "fim": 26.02,
+              "kicker": "Passo 1 di 3",
+              "titulo": "Scegli il tema",
+              "topicos": [
+                "Temi pronti nel catalogo",
+                "Portoghese, spagnolo, inglese e italiano",
+                "Lezioni, quiz e progressi inclusi"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-principal-2"
+              ],
+              "texto": "Passo uno: scegli il tema. Nel catalogo, tocca l'argomento che fa per te. I temi sono pronti in portoghese, spagnolo, inglese e italiano, già con lezioni, quiz e monitoraggio dei progressi del cliente."
+            },
+            {
+              "inicio": 26.02,
+              "fim": 38.06,
+              "kicker": "Passo 2 di 3",
+              "titulo": "L'IA fa tutto",
+              "topicos": [
+                "Il tuo brand applicato",
+                "Pagina e funnel scritti",
+                "Creatività preparate"
+              ],
+              "icone": "wand",
+              "trechos": [
+                "treino-principal-3"
+              ],
+              "texto": "Passo due: l'intelligenza artificiale fa tutto. Applica il tuo brand, scrive la pagina di vendita, crea il funnel di offerte e prepara le creatività. Tu controlli e cambi ciò che non fa per te."
+            },
+            {
+              "inicio": 38.06,
+              "fim": 56.12,
+              "kicker": "Passo 3 di 3",
+              "titulo": "Approva la campagna",
+              "topicos": [
+                "Pixel creato e installato",
+                "Tu approvi il budget",
+                "Segui le tue vendite"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-principal-4"
+              ],
+              "texto": "Passo tre: approva la campagna. L'intelligenza artificiale crea il pixel, lo installa sulla pagina e prepara l'annuncio. Controlli il riepilogo, approvi il budget e basta: segui le tue vendite. Se vuoi i dettagli, le lezioni facoltative qui sotto sono brevi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "treino-marca",
+      "tipo": "opcional",
+      "titulos": {
+        "pt": "Personalizar sua marca",
+        "es": "Personalizar tu marca",
+        "en": "Customize your brand",
+        "it": "Personalizza il tuo brand"
+      },
+      "descricoes": {
+        "pt": "Nome, cor e logo já preenchidos pela IA. Você só aprova ou troca.",
+        "es": "Nombre, color y logo ya completados por la IA. Tú solo apruebas o cambias.",
+        "en": "Name, color and logo already filled in by the AI. You just approve or change them.",
+        "it": "Nome, colore e logo già compilati dall'IA. Tu approvi o cambi."
+      },
+      "idiomas": {
+        "pt": {
+          "duracao_segundos": 23.31,
+          "audio_mp3": "aulas-audios-legendas/treinamento/pt/treino-marca.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/pt/treino-marca.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/pt/treino-marca.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/pt/treino-marca.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 7.69,
+              "kicker": "Aula opcional",
+              "titulo": "Sua marca em minutos",
+              "topicos": [
+                "Nome, cor, logo e preço",
+                "Tudo já vem preenchido",
+                "Personalizar leva minutos"
+              ],
+              "icone": "palette",
+              "trechos": [
+                "treino-marca-1"
+              ],
+              "texto": "Personalizar a sua marca leva minutos. No Editor, nome, cor, logo e preço já vêm preenchidos pela inteligência artificial."
+            },
+            {
+              "inicio": 7.69,
+              "fim": 15.92,
+              "kicker": "Confira",
+              "titulo": "Troque só o que quiser",
+              "topicos": [
+                "Nome do mini app",
+                "Cor principal e iniciais",
+                "Prévia mostra na hora"
+              ],
+              "icone": "pen",
+              "trechos": [
+                "treino-marca-2"
+              ],
+              "texto": "Troque só o que não combinar com você: o nome do mini app, a cor principal e as iniciais da logo. A prévia mostra na hora como o cliente vai ver."
+            },
+            {
+              "inicio": 15.92,
+              "fim": 23.31,
+              "kicker": "Publique",
+              "titulo": "Pegue seu link",
+              "topicos": [
+                "Confira como o cliente",
+                "Publique com um clique",
+                "O mini app já é seu"
+              ],
+              "icone": "link",
+              "trechos": [
+                "treino-marca-3"
+              ],
+              "texto": "Confira como se fosse o cliente comprando, publique com um clique e pegue o seu link. Pronto, o mini app já é seu, com a sua marca."
+            }
+          ]
+        },
+        "es": {
+          "duracao_segundos": 26.25,
+          "audio_mp3": "aulas-audios-legendas/treinamento/es/treino-marca.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/es/treino-marca.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/es/treino-marca.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/es/treino-marca.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 8.23,
+              "kicker": "Lección opcional",
+              "titulo": "Tu marca en minutos",
+              "topicos": [
+                "Nombre, color, logo y precio",
+                "Todo ya viene completado",
+                "Personalizar lleva minutos"
+              ],
+              "icone": "palette",
+              "trechos": [
+                "treino-marca-1"
+              ],
+              "texto": "Personalizar tu marca lleva minutos. En el Editor, nombre, color, logo y precio ya vienen completados por la inteligencia artificial."
+            },
+            {
+              "inicio": 8.23,
+              "fim": 18.4,
+              "kicker": "Revisa",
+              "titulo": "Cambia solo lo que quieras",
+              "topicos": [
+                "Nombre de la mini app",
+                "Color principal e iniciales",
+                "La vista previa lo muestra al instante"
+              ],
+              "icone": "pen",
+              "trechos": [
+                "treino-marca-2"
+              ],
+              "texto": "Cambia solo lo que no combine contigo: el nombre de la mini app, el color principal y las iniciales del logo. La vista previa muestra al instante cómo lo verá el cliente."
+            },
+            {
+              "inicio": 18.4,
+              "fim": 26.25,
+              "kicker": "Publica",
+              "titulo": "Toma tu enlace",
+              "topicos": [
+                "Revísalo como el cliente",
+                "Publica con un clic",
+                "La mini app ya es tuya"
+              ],
+              "icone": "link",
+              "trechos": [
+                "treino-marca-3"
+              ],
+              "texto": "Revísalo como si fueras el cliente comprando, publica con un clic y toma tu enlace. Listo, la mini app ya es tuya, con tu marca."
+            }
+          ]
+        },
+        "en": {
+          "duracao_segundos": 27.01,
+          "audio_mp3": "aulas-audios-legendas/treinamento/en/treino-marca.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/en/treino-marca.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/en/treino-marca.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/en/treino-marca.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 9.26,
+              "kicker": "Optional lesson",
+              "titulo": "Your brand in minutes",
+              "topicos": [
+                "Name, color, logo and price",
+                "Everything pre-filled",
+                "Customizing takes minutes"
+              ],
+              "icone": "palette",
+              "trechos": [
+                "treino-marca-1"
+              ],
+              "texto": "Customizing your brand takes minutes. In the Editor, name, color, logo and price already come filled in by the artificial intelligence."
+            },
+            {
+              "inicio": 9.26,
+              "fim": 18.33,
+              "kicker": "Review",
+              "titulo": "Change only what you want",
+              "topicos": [
+                "Mini app name",
+                "Main color and initials",
+                "Preview shows it instantly"
+              ],
+              "icone": "pen",
+              "trechos": [
+                "treino-marca-2"
+              ],
+              "texto": "Change only what does not fit you: the mini app name, the main color and the logo initials. The preview instantly shows how the customer will see it."
+            },
+            {
+              "inicio": 18.33,
+              "fim": 27.01,
+              "kicker": "Publish",
+              "titulo": "Grab your link",
+              "topicos": [
+                "Review it like the customer",
+                "Publish with one click",
+                "The mini app is yours"
+              ],
+              "icone": "link",
+              "trechos": [
+                "treino-marca-3"
+              ],
+              "texto": "Review it as if you were the customer buying, publish with one click and grab your link. Done: the mini app is yours, with your brand."
+            }
+          ]
+        },
+        "it": {
+          "duracao_segundos": 27.57,
+          "audio_mp3": "aulas-audios-legendas/treinamento/it/treino-marca.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/it/treino-marca.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/it/treino-marca.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/it/treino-marca.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 9.1,
+              "kicker": "Lezione facoltativa",
+              "titulo": "Il tuo brand in pochi minuti",
+              "topicos": [
+                "Nome, colore, logo e prezzo",
+                "Tutto già compilato",
+                "Personalizzare richiede pochi minuti"
+              ],
+              "icone": "palette",
+              "trechos": [
+                "treino-marca-1"
+              ],
+              "texto": "Personalizzare il tuo brand richiede pochi minuti. Nell'Editor, nome, colore, logo e prezzo sono già compilati dall'intelligenza artificiale."
+            },
+            {
+              "inicio": 9.1,
+              "fim": 18.66,
+              "kicker": "Controlla",
+              "titulo": "Cambia solo ciò che vuoi",
+              "topicos": [
+                "Nome della mini app",
+                "Colore principale e iniziali",
+                "L'anteprima lo mostra subito"
+              ],
+              "icone": "pen",
+              "trechos": [
+                "treino-marca-2"
+              ],
+              "texto": "Cambia solo ciò che non fa per te: il nome della mini app, il colore principale e le iniziali del logo. L'anteprima mostra subito come la vedrà il cliente."
+            },
+            {
+              "inicio": 18.66,
+              "fim": 27.57,
+              "kicker": "Pubblica",
+              "titulo": "Prendi il tuo link",
+              "topicos": [
+                "Controllala come il cliente",
+                "Pubblica con un clic",
+                "La mini app è tua"
+              ],
+              "icone": "link",
+              "trechos": [
+                "treino-marca-3"
+              ],
+              "texto": "Controllala come se fossi il cliente che compra, pubblicala con un clic e prendi il tuo link. Fatto: la mini app è tua, con il tuo brand."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "treino-pagina",
+      "tipo": "opcional",
+      "titulos": {
+        "pt": "Página de vendas automática",
+        "es": "Página de ventas automática",
+        "en": "Automatic sales page",
+        "it": "Pagina di vendita automatica"
+      },
+      "descricoes": {
+        "pt": "A IA escreve a página inteira; você confere preço, garantia e checkout.",
+        "es": "La IA escribe la página entera; tú revisas precio, garantía y checkout.",
+        "en": "The AI writes the whole page; you check the price, guarantee and checkout.",
+        "it": "L'IA scrive tutta la pagina; tu controlli prezzo, garanzia e checkout."
+      },
+      "idiomas": {
+        "pt": {
+          "duracao_segundos": 23.12,
+          "audio_mp3": "aulas-audios-legendas/treinamento/pt/treino-pagina.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/pt/treino-pagina.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/pt/treino-pagina.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/pt/treino-pagina.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 9.1,
+              "kicker": "Aula opcional",
+              "titulo": "Página gerada pela IA",
+              "topicos": [
+                "Gerada a partir do tema",
+                "Título e benefícios escritos",
+                "O que o cliente recebe"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-pagina-1"
+              ],
+              "texto": "A página de vendas é gerada automaticamente a partir do tema que você escolheu. A inteligência artificial escreve o título, os benefícios e o que o cliente recebe."
+            },
+            {
+              "inicio": 9.1,
+              "fim": 16.26,
+              "kicker": "Confira",
+              "titulo": "Preço, garantia e promessa",
+              "topicos": [
+                "Confira o preço",
+                "Garantia clara",
+                "Promessa que você cumpre"
+              ],
+              "icone": "check",
+              "trechos": [
+                "treino-pagina-2"
+              ],
+              "texto": "Confira o preço, a garantia e a promessa: nada de prometer o que você não pode cumprir. Ajustar agora leva minutos."
+            },
+            {
+              "inicio": 16.26,
+              "fim": 23.12,
+              "kicker": "Receba",
+              "titulo": "O checkout é seu",
+              "topicos": [
+                "Cole o link do seu checkout",
+                "100% de cada venda é seu",
+                "Depois é só publicar"
+              ],
+              "icone": "wallet",
+              "trechos": [
+                "treino-pagina-3"
+              ],
+              "texto": "Cole o link do seu checkout para receber cem por cento do valor de cada venda, direto na sua conta. Depois é só publicar."
+            }
+          ]
+        },
+        "es": {
+          "duracao_segundos": 24.38,
+          "audio_mp3": "aulas-audios-legendas/treinamento/es/treino-pagina.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/es/treino-pagina.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/es/treino-pagina.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/es/treino-pagina.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 9.48,
+              "kicker": "Lección opcional",
+              "titulo": "Página generada por la IA",
+              "topicos": [
+                "Generada desde el tema",
+                "Título y beneficios escritos",
+                "Lo que recibe el cliente"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-pagina-1"
+              ],
+              "texto": "La página de ventas se genera automáticamente desde el tema que elegiste. La inteligencia artificial escribe el título, los beneficios y lo que recibe el cliente."
+            },
+            {
+              "inicio": 9.48,
+              "fim": 16.72,
+              "kicker": "Revisa",
+              "titulo": "Precio, garantía y promesa",
+              "topicos": [
+                "Revisa el precio",
+                "Garantía clara",
+                "Promesa que sí cumples"
+              ],
+              "icone": "check",
+              "trechos": [
+                "treino-pagina-2"
+              ],
+              "texto": "Revisa el precio, la garantía y la promesa: nada de prometer lo que no puedes cumplir. Ajustarlo ahora lleva minutos."
+            },
+            {
+              "inicio": 16.72,
+              "fim": 24.38,
+              "kicker": "Recibe",
+              "titulo": "El checkout es tuyo",
+              "topicos": [
+                "Pega el enlace de tu checkout",
+                "El 100% de cada venta es tuyo",
+                "Después solo queda publicar"
+              ],
+              "icone": "wallet",
+              "trechos": [
+                "treino-pagina-3"
+              ],
+              "texto": "Pega el enlace de tu checkout para recibir el cien por ciento del valor de cada venta, directo en tu cuenta. Después solo queda publicar."
+            }
+          ]
+        },
+        "en": {
+          "duracao_segundos": 25.86,
+          "audio_mp3": "aulas-audios-legendas/treinamento/en/treino-pagina.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/en/treino-pagina.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/en/treino-pagina.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/en/treino-pagina.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 10.32,
+              "kicker": "Optional lesson",
+              "titulo": "Page generated by the AI",
+              "topicos": [
+                "Generated from the theme",
+                "Headline and benefits written",
+                "What the customer receives"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-pagina-1"
+              ],
+              "texto": "The sales page is generated automatically from the theme you picked. The artificial intelligence writes the headline, the benefits and what the customer receives."
+            },
+            {
+              "inicio": 10.32,
+              "fim": 18.17,
+              "kicker": "Review",
+              "titulo": "Price, guarantee and promise",
+              "topicos": [
+                "Check the price",
+                "Clear guarantee",
+                "A promise you can keep"
+              ],
+              "icone": "check",
+              "trechos": [
+                "treino-pagina-2"
+              ],
+              "texto": "Check the price, the guarantee and the promise: never promise what you cannot deliver. Adjusting it now takes minutes."
+            },
+            {
+              "inicio": 18.17,
+              "fim": 25.86,
+              "kicker": "Get paid",
+              "titulo": "The checkout is yours",
+              "topicos": [
+                "Paste your checkout link",
+                "100% of every sale is yours",
+                "Then just publish"
+              ],
+              "icone": "wallet",
+              "trechos": [
+                "treino-pagina-3"
+              ],
+              "texto": "Paste your checkout link to receive one hundred percent of every sale, straight into your account. Then just publish."
+            }
+          ]
+        },
+        "it": {
+          "duracao_segundos": 26.78,
+          "audio_mp3": "aulas-audios-legendas/treinamento/it/treino-pagina.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/it/treino-pagina.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/it/treino-pagina.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/it/treino-pagina.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 10.93,
+              "kicker": "Lezione facoltativa",
+              "titulo": "Pagina generata dall'IA",
+              "topicos": [
+                "Generata dal tema",
+                "Titolo e benefici scritti",
+                "Ciò che riceve il cliente"
+              ],
+              "icone": "layout",
+              "trechos": [
+                "treino-pagina-1"
+              ],
+              "texto": "La pagina di vendita viene generata automaticamente dal tema che hai scelto. L'intelligenza artificiale scrive il titolo, i benefici e ciò che riceve il cliente."
+            },
+            {
+              "inicio": 10.93,
+              "fim": 19.01,
+              "kicker": "Controlla",
+              "titulo": "Prezzo, garanzia e promessa",
+              "topicos": [
+                "Controlla il prezzo",
+                "Garanzia chiara",
+                "Una promessa che puoi mantenere"
+              ],
+              "icone": "check",
+              "trechos": [
+                "treino-pagina-2"
+              ],
+              "texto": "Controlla prezzo, garanzia e promessa: non promettere mai ciò che non puoi mantenere. Regolarlo ora richiede pochi minuti."
+            },
+            {
+              "inicio": 19.01,
+              "fim": 26.78,
+              "kicker": "Ricevi",
+              "titulo": "Il checkout è tuo",
+              "topicos": [
+                "Incolla il link del tuo checkout",
+                "Il 100% di ogni vendita è tuo",
+                "Poi pubblica"
+              ],
+              "icone": "wallet",
+              "trechos": [
+                "treino-pagina-3"
+              ],
+              "texto": "Incolla il link del tuo checkout per ricevere il cento per cento di ogni vendita, direttamente sul tuo conto. Poi pubblica."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "treino-funil",
+      "tipo": "opcional",
+      "titulos": {
+        "pt": "Funil de upsells sem esforço",
+        "es": "Embudo de upsells sin esfuerzo",
+        "en": "Effortless upsell funnel",
+        "it": "Funnel di upsell senza fatica"
+      },
+      "descricoes": {
+        "pt": "Oferta extra depois da compra, sugerida e montada pela IA.",
+        "es": "Oferta extra después de la compra, sugerida y armada por la IA.",
+        "en": "An extra offer after purchase, suggested and built by the AI.",
+        "it": "Un'offerta extra dopo l'acquisto, suggerita e creata dall'IA."
+      },
+      "idiomas": {
+        "pt": {
+          "duracao_segundos": 23.93,
+          "audio_mp3": "aulas-audios-legendas/treinamento/pt/treino-funil.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/pt/treino-funil.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/pt/treino-funil.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/pt/treino-funil.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 9.64,
+              "kicker": "Aula opcional",
+              "titulo": "Upsell e downsell, sem jargão",
+              "topicos": [
+                "Upsell: produto extra que combina",
+                "Downsell: oferta menor se recusar",
+                "Simples assim"
+              ],
+              "icone": "funnel",
+              "trechos": [
+                "treino-funil-1"
+              ],
+              "texto": "Funil é simples: depois que o cliente compra, você oferece um produto extra que combina. Isso é o upsell. Se ele recusar, uma oferta menor aparece: o downsell."
+            },
+            {
+              "inicio": 9.64,
+              "fim": 17.26,
+              "kicker": "Automático",
+              "titulo": "A IA sugere as ofertas",
+              "topicos": [
+                "Nada de montar na mão",
+                "Produtos certos por etapa",
+                "A partir do seu tema"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-funil-2"
+              ],
+              "texto": "Você não precisa montar nada na mão. A inteligência artificial sugere os produtos certos para cada etapa, a partir do seu tema."
+            },
+            {
+              "inicio": 17.26,
+              "fim": 23.93,
+              "kicker": "Aprove",
+              "titulo": "O funil trabalha sozinho",
+              "topicos": [
+                "Confira as ofertas",
+                "Aprove uma vez",
+                "Mais valor por cliente"
+              ],
+              "icone": "trending",
+              "trechos": [
+                "treino-funil-3"
+              ],
+              "texto": "Confira as ofertas, aprove, e o funil passa a trabalhar sozinho em cada venda, aumentando o valor de cada cliente."
+            }
+          ]
+        },
+        "es": {
+          "duracao_segundos": 25.03,
+          "audio_mp3": "aulas-audios-legendas/treinamento/es/treino-funil.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/es/treino-funil.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/es/treino-funil.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/es/treino-funil.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 10.74,
+              "kicker": "Lección opcional",
+              "titulo": "Upsell y downsell, sin jerga",
+              "topicos": [
+                "Upsell: producto extra que combina",
+                "Downsell: oferta menor si rechaza",
+                "Así de simple"
+              ],
+              "icone": "funnel",
+              "trechos": [
+                "treino-funil-1"
+              ],
+              "texto": "El embudo es simple: después de que el cliente compra, ofreces un producto extra que combina. Eso es el upsell. Si lo rechaza, aparece una oferta menor: el downsell."
+            },
+            {
+              "inicio": 10.74,
+              "fim": 18.17,
+              "kicker": "Automático",
+              "titulo": "La IA sugiere las ofertas",
+              "topicos": [
+                "Nada de armar a mano",
+                "Productos correctos por etapa",
+                "Desde tu tema"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-funil-2"
+              ],
+              "texto": "No necesitas armar nada a mano. La inteligencia artificial sugiere los productos correctos para cada etapa, desde tu tema."
+            },
+            {
+              "inicio": 18.17,
+              "fim": 25.03,
+              "kicker": "Aprueba",
+              "titulo": "El embudo trabaja solo",
+              "topicos": [
+                "Revisa las ofertas",
+                "Aprueba una vez",
+                "Más valor por cliente"
+              ],
+              "icone": "trending",
+              "trechos": [
+                "treino-funil-3"
+              ],
+              "texto": "Revisa las ofertas, aprueba, y el embudo pasa a trabajar solo en cada venta, aumentando el valor de cada cliente."
+            }
+          ]
+        },
+        "en": {
+          "duracao_segundos": 27.2,
+          "audio_mp3": "aulas-audios-legendas/treinamento/en/treino-funil.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/en/treino-funil.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/en/treino-funil.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/en/treino-funil.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 11.01,
+              "kicker": "Optional lesson",
+              "titulo": "Upsell and downsell, no jargon",
+              "topicos": [
+                "Upsell: a fitting extra product",
+                "Downsell: a smaller offer if they decline",
+                "That simple"
+              ],
+              "icone": "funnel",
+              "trechos": [
+                "treino-funil-1"
+              ],
+              "texto": "A funnel is simple: after the customer buys, you offer an extra product that fits. That is the upsell. If they decline, a smaller offer appears: the downsell."
+            },
+            {
+              "inicio": 11.01,
+              "fim": 19.05,
+              "kicker": "Automatic",
+              "titulo": "The AI suggests the offers",
+              "topicos": [
+                "No building by hand",
+                "Right products per stage",
+                "Based on your theme"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-funil-2"
+              ],
+              "texto": "You do not need to build anything by hand. The artificial intelligence suggests the right products for each stage, based on your theme."
+            },
+            {
+              "inicio": 19.05,
+              "fim": 27.2,
+              "kicker": "Approve",
+              "titulo": "The funnel works on its own",
+              "topicos": [
+                "Review the offers",
+                "Approve once",
+                "More value per customer"
+              ],
+              "icone": "trending",
+              "trechos": [
+                "treino-funil-3"
+              ],
+              "texto": "Review the offers, approve, and the funnel starts working on its own in every sale, increasing the value of each customer."
+            }
+          ]
+        },
+        "it": {
+          "duracao_segundos": 26.28,
+          "audio_mp3": "aulas-audios-legendas/treinamento/it/treino-funil.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/it/treino-funil.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/it/treino-funil.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/it/treino-funil.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 10.55,
+              "kicker": "Lezione facoltativa",
+              "titulo": "Upsell e downsell, senza gergo",
+              "topicos": [
+                "Upsell: un prodotto extra che si abbina",
+                "Downsell: un'offerta più piccola se rifiuta",
+                "Così semplice"
+              ],
+              "icone": "funnel",
+              "trechos": [
+                "treino-funil-1"
+              ],
+              "texto": "Un funnel è semplice: dopo che il cliente compra, offri un prodotto extra che si abbina. Questo è l'upsell. Se rifiuta, appare un'offerta più piccola: il downsell."
+            },
+            {
+              "inicio": 10.55,
+              "fim": 18.59,
+              "kicker": "Automatico",
+              "titulo": "L'IA suggerisce le offerte",
+              "topicos": [
+                "Niente da costruire a mano",
+                "Prodotti giusti per ogni passaggio",
+                "In base al tuo tema"
+              ],
+              "icone": "sparkles",
+              "trechos": [
+                "treino-funil-2"
+              ],
+              "texto": "Non devi costruire nulla a mano. L'intelligenza artificiale suggerisce i prodotti giusti per ogni passaggio, in base al tuo tema."
+            },
+            {
+              "inicio": 18.59,
+              "fim": 26.28,
+              "kicker": "Approva",
+              "titulo": "Il funnel lavora da solo",
+              "topicos": [
+                "Controlla le offerte",
+                "Approva una volta",
+                "Più valore per cliente"
+              ],
+              "icone": "trending",
+              "trechos": [
+                "treino-funil-3"
+              ],
+              "texto": "Controlla le offerte, approva, e il funnel inizia a lavorare da solo in ogni vendita, aumentando il valore di ogni cliente."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "treino-campanha",
+      "tipo": "opcional",
+      "titulos": {
+        "pt": "Campanha e pixel com IA",
+        "es": "Campaña y píxel con IA",
+        "en": "Campaign and pixel with AI",
+        "it": "Campagna e pixel con l'IA"
+      },
+      "descricoes": {
+        "pt": "A IA cria o pixel e monta o anúncio; nada gasta sem sua aprovação.",
+        "es": "La IA crea el píxel y arma el anuncio; nada se gasta sin tu aprobación.",
+        "en": "The AI creates the pixel and builds the ad; nothing is spent without your approval.",
+        "it": "L'IA crea il pixel e prepara l'annuncio; nulla viene speso senza la tua approvazione."
+      },
+      "idiomas": {
+        "pt": {
+          "duracao_segundos": 27.35,
+          "audio_mp3": "aulas-audios-legendas/treinamento/pt/treino-campanha.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/pt/treino-campanha.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/pt/treino-campanha.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/pt/treino-campanha.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 9.07,
+              "kicker": "Aula opcional",
+              "titulo": "Pixel sem mistério",
+              "topicos": [
+                "Avisa quem visitou",
+                "Quem chegou ao checkout",
+                "E quem comprou"
+              ],
+              "icone": "target",
+              "trechos": [
+                "treino-campanha-1"
+              ],
+              "texto": "Pixel é um código que avisa o Meta e o Google quem visitou, quem chegou ao checkout e quem comprou. É isso que faz o anúncio encontrar mais compradores."
+            },
+            {
+              "inicio": 9.07,
+              "fim": 18.4,
+              "kicker": "Automático",
+              "titulo": "A IA monta a campanha",
+              "topicos": [
+                "Pixel criado e instalado",
+                "Público e orçamento prontos",
+                "Criativos incluídos"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-campanha-2"
+              ],
+              "texto": "Na tela Campanha com IA, a inteligência artificial cria o pixel, instala na página e monta a campanha inteira: público, orçamento e criativos."
+            },
+            {
+              "inicio": 18.4,
+              "fim": 27.35,
+              "kicker": "Aprove",
+              "titulo": "Nada gasta sem você",
+              "topicos": [
+                "Confira o resumo",
+                "Só aprova se estiver certo",
+                "Acompanhe todo dia"
+              ],
+              "icone": "chart",
+              "trechos": [
+                "treino-campanha-3"
+              ],
+              "texto": "Você confere o resumo e só aprova se estiver tudo certo. Nada gasta sem a sua aprovação. Depois, acompanhe impressões, cliques e vendas todo dia."
+            }
+          ]
+        },
+        "es": {
+          "duracao_segundos": 30.66,
+          "audio_mp3": "aulas-audios-legendas/treinamento/es/treino-campanha.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/es/treino-campanha.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/es/treino-campanha.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/es/treino-campanha.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 10.36,
+              "kicker": "Lección opcional",
+              "titulo": "Píxel sin misterio",
+              "topicos": [
+                "Avisa quién visitó",
+                "Quién llegó al checkout",
+                "Y quién compró"
+              ],
+              "icone": "target",
+              "trechos": [
+                "treino-campanha-1"
+              ],
+              "texto": "El píxel es un código que avisa a Meta y a Google quién visitó, quién llegó al checkout y quién compró. Eso es lo que hace que el anuncio encuentre más compradores."
+            },
+            {
+              "inicio": 10.36,
+              "fim": 20.53,
+              "kicker": "Automático",
+              "titulo": "La IA arma la campaña",
+              "topicos": [
+                "Píxel creado e instalado",
+                "Público y presupuesto listos",
+                "Creativos incluidos"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-campanha-2"
+              ],
+              "texto": "En la pantalla Campaña con IA, la inteligencia artificial crea el píxel, lo instala en la página y arma la campaña entera: público, presupuesto y creativos."
+            },
+            {
+              "inicio": 20.53,
+              "fim": 30.66,
+              "kicker": "Aprueba",
+              "titulo": "Nada se gasta sin ti",
+              "topicos": [
+                "Revisa el resumen",
+                "Solo aprueba si está correcto",
+                "Síguelo todos los días"
+              ],
+              "icone": "chart",
+              "trechos": [
+                "treino-campanha-3"
+              ],
+              "texto": "Revisas el resumen y solo apruebas si está todo correcto. Nada se gasta sin tu aprobación. Después, sigue impresiones, clics y ventas todos los días."
+            }
+          ]
+        },
+        "en": {
+          "duracao_segundos": 31.96,
+          "audio_mp3": "aulas-audios-legendas/treinamento/en/treino-campanha.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/en/treino-campanha.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/en/treino-campanha.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/en/treino-campanha.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 10.25,
+              "kicker": "Optional lesson",
+              "titulo": "Pixel, no mystery",
+              "topicos": [
+                "Reports who visited",
+                "Who reached checkout",
+                "And who bought"
+              ],
+              "icone": "target",
+              "trechos": [
+                "treino-campanha-1"
+              ],
+              "texto": "A pixel is a code that tells Meta and Google who visited, who reached checkout and who bought. That is what makes the ad find more buyers."
+            },
+            {
+              "inicio": 10.25,
+              "fim": 21.87,
+              "kicker": "Automatic",
+              "titulo": "The AI builds the campaign",
+              "topicos": [
+                "Pixel created and installed",
+                "Audience and budget ready",
+                "Creatives included"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-campanha-2"
+              ],
+              "texto": "On the Campaign with AI screen, the artificial intelligence creates the pixel, installs it on the page and builds the whole campaign: audience, budget and creatives."
+            },
+            {
+              "inicio": 21.87,
+              "fim": 31.96,
+              "kicker": "Approve",
+              "titulo": "Nothing is spent without you",
+              "topicos": [
+                "Review the summary",
+                "Only approve if it is right",
+                "Track it every day"
+              ],
+              "icone": "chart",
+              "trechos": [
+                "treino-campanha-3"
+              ],
+              "texto": "You review the summary and only approve if everything is right. Nothing is spent without your approval. Then track impressions, clicks and sales every day."
+            }
+          ]
+        },
+        "it": {
+          "duracao_segundos": 32.23,
+          "audio_mp3": "aulas-audios-legendas/treinamento/it/treino-campanha.mp3",
+          "video": null,
+          "legenda_srt": "aulas-audios-legendas/treinamento/it/treino-campanha.srt",
+          "legenda_vtt": "aulas-audios-legendas/treinamento/it/treino-campanha.vtt",
+          "roteiro_txt": "aulas-audios-legendas/treinamento/it/treino-campanha.txt",
+          "cenas": [
+            {
+              "inicio": 0.0,
+              "fim": 10.44,
+              "kicker": "Lezione facoltativa",
+              "titulo": "Pixel, senza misteri",
+              "topicos": [
+                "Segnala chi ha visitato",
+                "Chi è arrivato al checkout",
+                "E chi ha comprato"
+              ],
+              "icone": "target",
+              "trechos": [
+                "treino-campanha-1"
+              ],
+              "texto": "Un pixel è un codice che dice a Meta e a Google chi ha visitato, chi è arrivato al checkout e chi ha comprato. È questo che fa trovare all'annuncio più compratori."
+            },
+            {
+              "inicio": 10.44,
+              "fim": 21.37,
+              "kicker": "Automatico",
+              "titulo": "L'IA prepara la campagna",
+              "topicos": [
+                "Pixel creato e installato",
+                "Pubblico e budget pronti",
+                "Creatività incluse"
+              ],
+              "icone": "megaphone",
+              "trechos": [
+                "treino-campanha-2"
+              ],
+              "texto": "Nella schermata Campagna con IA, l'intelligenza artificiale crea il pixel, lo installa sulla pagina e prepara tutta la campagna: pubblico, budget e creatività."
+            },
+            {
+              "inicio": 21.37,
+              "fim": 32.23,
+              "kicker": "Approva",
+              "titulo": "Nulla viene speso senza di te",
+              "topicos": [
+                "Controlla il riepilogo",
+                "Approva solo se è giusto",
+                "Seguilo ogni giorno"
+              ],
+              "icone": "chart",
+              "trechos": [
+                "treino-campanha-3"
+              ],
+              "texto": "Controlli il riepilogo e approvi solo se è tutto giusto. Nulla viene speso senza la tua approvazione. Poi segui impressioni, clic e vendite ogni giorno."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

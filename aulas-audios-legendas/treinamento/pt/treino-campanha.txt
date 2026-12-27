@@ -1,0 +1,10 @@
+Campanha e pixel com IA (Português (Brasil))
+
+[Aula opcional] Pixel sem mistério
+Pixel é um código que avisa o Meta e o Google quem visitou, quem chegou ao checkout e quem comprou. É isso que faz o anúncio encontrar mais compradores.
+
+[Automático] A IA monta a campanha
+Na tela Campanha com IA, a inteligência artificial cria o pixel, instala na página e monta a campanha inteira: público, orçamento e criativos.
+
+[Aprove] Nada gasta sem você
+Você confere o resumo e só aprova se estiver tudo certo. Nada gasta sem a sua aprovação. Depois, acompanhe impressões, cliques e vendas todo dia.

@@ -1,0 +1,7 @@
+Aula principal em português: quem fala é o VÍDEO da apresentadora
+(58,38 s, boca sincronizada, aprovado pelo dono em 27/12/2026).
+Arquivo: painel-codigo-fonte/client/src/assets/presenter-principal-pt.mp4
+Poster: painel-codigo-fonte/client/src/assets/presenter-principal-pt-poster.webp
+Legenda: treino-principal.srt/.vtt nesta pasta (tempos medidos nas pausas reais da fala).
+NÃO usar os trechos MP3 treino-principal-1..4 em PT dos sprites: são da versão
+anterior do roteiro e não batem com a legenda do vídeo.

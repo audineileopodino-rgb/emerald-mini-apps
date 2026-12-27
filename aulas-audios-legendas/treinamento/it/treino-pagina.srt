@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:10,930
+La pagina di vendita viene generata automaticamente dal tema che hai scelto. L'intelligenza artificiale scrive il titolo, i benefici e ciò che riceve il cliente.
+
+2
+00:00:10,930 --> 00:00:19,010
+Controlla prezzo, garanzia e promessa: non promettere mai ciò che non puoi mantenere. Regolarlo ora richiede pochi minuti.
+
+3
+00:00:19,010 --> 00:00:26,780
+Incolla il link del tuo checkout per ricevere il cento per cento di ogni vendita, direttamente sul tuo conto. Poi pubblica.
