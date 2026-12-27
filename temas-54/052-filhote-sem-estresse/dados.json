@@ -1,0 +1,84 @@
+{
+  "numero": 52,
+  "slug": "filhote-sem-estresse",
+  "categoria": "Pets",
+  "categoria_por_idioma": {
+    "pt": "Pets",
+    "es": "Mascotas",
+    "en": "Pets",
+    "it": "Animali"
+  },
+  "icone": "paw",
+  "destaque": false,
+  "nomes": {
+    "pt": "Filhote sem Estresse",
+    "es": "Cachorro sin Estrés",
+    "en": "Stress-Free Puppy",
+    "it": "Cucciolo senza Stress"
+  },
+  "descricoes": {
+    "pt": "Os primeiros meses do filhote sem bagunça nem choro.",
+    "es": "Los primeros meses del cachorro sin desorden ni llanto.",
+    "en": "Your puppy's first months with no mess and no crying.",
+    "it": "I primi mesi del cucciolo senza disordine e senza pianti."
+  },
+  "modulos": 3,
+  "aulas": 11,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-5.webp célula 6 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Filhote sem Estresse",
+      "es": "Cachorro sin Estrés",
+      "en": "Stress-Free Puppy",
+      "it": "Cucciolo senza Stress"
+    },
+    "subtitulo": {
+      "pt": "Os primeiros meses do filhote sem bagunça nem choro.",
+      "es": "Los primeros meses del cachorro sin desorden ni llanto.",
+      "en": "Your puppy's first months with no mess and no crying.",
+      "it": "I primi mesi del cucciolo senza disordine e senza pianti."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#db2777",
+    "cor_secundaria": "#fbcfe8",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 11,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

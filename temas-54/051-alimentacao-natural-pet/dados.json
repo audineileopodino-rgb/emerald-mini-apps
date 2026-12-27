@@ -1,0 +1,83 @@
+{
+  "numero": 51,
+  "slug": "alimentacao-natural-pet",
+  "categoria": "Pets",
+  "categoria_por_idioma": {
+    "pt": "Pets",
+    "es": "Mascotas",
+    "en": "Pets",
+    "it": "Animali"
+  },
+  "icone": "bone",
+  "destaque": false,
+  "nomes": {
+    "pt": "Alimentação Natural Pet",
+    "es": "Alimentación Natural Pet",
+    "en": "Natural Pet Food",
+    "it": "Alimentazione Naturale Pet"
+  },
+  "descricoes": {
+    "pt": "Receitas naturais e seguras para cães e gatos.",
+    "es": "Recetas naturales y seguras para perros y gatos.",
+    "en": "Natural, safe recipes for dogs and cats.",
+    "it": "Ricette naturali e sicure per cani e gatti."
+  },
+  "modulos": 5,
+  "aulas": 10,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-5.webp célula 5 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Alimentação Natural Pet",
+      "es": "Alimentación Natural Pet",
+      "en": "Natural Pet Food",
+      "it": "Alimentazione Naturale Pet"
+    },
+    "subtitulo": {
+      "pt": "Receitas naturais e seguras para cães e gatos.",
+      "es": "Recetas naturales y seguras para perros y gatos.",
+      "en": "Natural, safe recipes for dogs and cats.",
+      "it": "Ricette naturali e sicure per cani e gatti."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#16a34a",
+    "cor_secundaria": "#86efac",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 10,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,86 @@
+{
+  "numero": 40,
+  "slug": "produtos-digitais",
+  "categoria": "Renda e marketing",
+  "categoria_por_idioma": {
+    "pt": "Renda e marketing",
+    "es": "Ingresos y marketing",
+    "en": "Income & marketing",
+    "it": "Reddito e marketing"
+  },
+  "icone": "package",
+  "destaque": false,
+  "nomes": {
+    "pt": "Produtos Digitais",
+    "es": "Productos Digitales",
+    "en": "Digital Products",
+    "it": "Prodotti Digitali"
+  },
+  "descricoes": {
+    "pt": "Crie e venda seu primeiro produto digital do zero.",
+    "es": "Crea y vende tu primer producto digital desde cero.",
+    "en": "Create and sell your first digital product from zero.",
+    "it": "Crea e vendi il tuo primo prodotto digitale da zero."
+  },
+  "modulos": 3,
+  "aulas": 13,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-4.webp célula 3 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Produtos Digitais",
+      "es": "Productos Digitales",
+      "en": "Digital Products",
+      "it": "Prodotti Digitali"
+    },
+    "subtitulo": {
+      "pt": "Crie e venda seu primeiro produto digital do zero.",
+      "es": "Crea y vende tu primer producto digital desde cero.",
+      "en": "Create and sell your first digital product from zero.",
+      "it": "Crea e vendi il tuo primo prodotto digitale da zero."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#047857",
+    "cor_secundaria": "#6ee7b7",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 13,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,85 @@
+{
+  "numero": 39,
+  "slug": "copy-que-converte",
+  "categoria": "Renda e marketing",
+  "categoria_por_idioma": {
+    "pt": "Renda e marketing",
+    "es": "Ingresos y marketing",
+    "en": "Income & marketing",
+    "it": "Reddito e marketing"
+  },
+  "icone": "pen",
+  "destaque": false,
+  "nomes": {
+    "pt": "Copy que Converte",
+    "es": "Copy que Convierte",
+    "en": "Copy that Converts",
+    "it": "Copy che Converte"
+  },
+  "descricoes": {
+    "pt": "Textos de venda que fazem a pessoa clicar e comprar.",
+    "es": "Textos de venta que hacen que la persona haga clic y compre.",
+    "en": "Sales copy that makes people click and buy.",
+    "it": "Testi di vendita che fanno cliccare e comprare."
+  },
+  "modulos": 5,
+  "aulas": 12,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-4.webp célula 2 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Copy que Converte",
+      "es": "Copy que Convierte",
+      "en": "Copy that Converts",
+      "it": "Copy che Converte"
+    },
+    "subtitulo": {
+      "pt": "Textos de venda que fazem a pessoa clicar e comprar.",
+      "es": "Textos de venta que hacen que la persona haga clic y compre.",
+      "en": "Sales copy that makes people click and buy.",
+      "it": "Testi di vendita che fanno cliccare e comprare."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#b45309",
+    "cor_secundaria": "#fcd34d",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 12,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

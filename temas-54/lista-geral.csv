@@ -1,0 +1,55 @@
+numero,slug,nome_pt,categoria,modulos,aulas,preco_sugerido_brl,capa,dados
+1,poder-da-oracao,Poder da Oração,Mente e espiritualidade,3,9,27,001-poder-da-oracao/capa.webp,001-poder-da-oracao/dados.json
+2,anti-ansiedade,Anti-Ansiedade,Mente e espiritualidade,4,10,27,002-anti-ansiedade/capa.webp,002-anti-ansiedade/dados.json
+3,sono-profundo,Sono Profundo,Mente e espiritualidade,5,11,27,003-sono-profundo/capa.webp,003-sono-profundo/dados.json
+4,gratidao-diaria,Gratidão Diária,Mente e espiritualidade,3,12,27,004-gratidao-diaria/capa.webp,004-gratidao-diaria/dados.json
+5,meditacao-guiada,Meditação Guiada,Mente e espiritualidade,4,13,27,005-meditacao-guiada/capa.webp,005-meditacao-guiada/dados.json
+6,foco-e-disciplina,Foco e Disciplina,Mente e espiritualidade,5,14,27,006-foco-e-disciplina/capa.webp,006-foco-e-disciplina/dados.json
+7,inteligencia-emocional,Inteligência Emocional,Mente e espiritualidade,3,15,27,007-inteligencia-emocional/capa.webp,007-inteligencia-emocional/dados.json
+8,mente-prospera,Mente Próspera,Mente e espiritualidade,4,9,27,008-mente-prospera/capa.webp,008-mente-prospera/dados.json
+9,pilates-em-casa,Pilates em Casa,Saúde e forma,5,10,27,009-pilates-em-casa/capa.webp,009-pilates-em-casa/dados.json
+10,treino-15-minutos,Treino em 15 Minutos,Saúde e forma,3,11,27,010-treino-15-minutos/capa.webp,010-treino-15-minutos/dados.json
+11,barriga-chapada,Barriga Chapada,Saúde e forma,4,12,27,011-barriga-chapada/capa.webp,011-barriga-chapada/dados.json
+12,yoga-iniciantes,Yoga para Iniciantes,Saúde e forma,5,13,27,012-yoga-iniciantes/capa.webp,012-yoga-iniciantes/dados.json
+13,alongamento-diario,Alongamento Diário,Saúde e forma,3,14,27,013-alongamento-diario/capa.webp,013-alongamento-diario/dados.json
+14,postura-e-coluna,Postura e Coluna,Saúde e forma,4,15,27,014-postura-e-coluna/capa.webp,014-postura-e-coluna/dados.json
+15,corrida-do-zero,Corrida do Zero,Saúde e forma,5,9,27,015-corrida-do-zero/capa.webp,015-corrida-do-zero/dados.json
+16,forca-em-casa,Força em Casa,Saúde e forma,3,10,27,016-forca-em-casa/capa.webp,016-forca-em-casa/dados.json
+17,mobilidade-40-mais,Mobilidade 40+,Saúde e forma,4,11,27,017-mobilidade-40-mais/capa.webp,017-mobilidade-40-mais/dados.json
+18,receitas-fit,Receitas Fit,Culinária,5,12,27,018-receitas-fit/capa.webp,018-receitas-fit/dados.json
+19,marmitas-da-semana,Marmitas da Semana,Culinária,3,13,27,019-marmitas-da-semana/capa.webp,019-marmitas-da-semana/dados.json
+20,doces-sem-acucar,Doces sem Açúcar,Culinária,4,14,27,020-doces-sem-acucar/capa.webp,020-doces-sem-acucar/dados.json
+21,air-fryer-facil,Air Fryer Fácil,Culinária,5,15,27,021-air-fryer-facil/capa.webp,021-air-fryer-facil/dados.json
+22,paes-artesanais,Pães Artesanais,Culinária,3,9,27,022-paes-artesanais/capa.webp,022-paes-artesanais/dados.json
+23,comida-de-verdade,Comida de Verdade,Culinária,4,10,27,023-comida-de-verdade/capa.webp,023-comida-de-verdade/dados.json
+24,sucos-e-shakes,Sucos e Shakes,Culinária,5,11,27,024-sucos-e-shakes/capa.webp,024-sucos-e-shakes/dados.json
+25,churrasco-em-casa,Churrasco em Casa,Culinária,3,12,27,025-churrasco-em-casa/capa.webp,025-churrasco-em-casa/dados.json
+26,maquiagem-do-zero,Maquiagem do Zero,Beleza e profissões,4,13,27,026-maquiagem-do-zero/capa.webp,026-maquiagem-do-zero/dados.json
+27,unhas-em-gel,Unhas em Gel,Beleza e profissões,5,14,27,027-unhas-em-gel/capa.webp,027-unhas-em-gel/dados.json
+28,cabelo-em-casa,Cabelo em Casa,Beleza e profissões,3,15,27,028-cabelo-em-casa/capa.webp,028-cabelo-em-casa/dados.json
+29,sobrancelhas-perfeitas,Sobrancelhas Perfeitas,Beleza e profissões,4,9,27,029-sobrancelhas-perfeitas/capa.webp,029-sobrancelhas-perfeitas/dados.json
+30,barbeiro-profissional,Barbeiro Profissional,Beleza e profissões,5,10,27,030-barbeiro-profissional/capa.webp,030-barbeiro-profissional/dados.json
+31,estetica-facial,Estética Facial,Beleza e profissões,3,11,27,031-estetica-facial/capa.webp,031-estetica-facial/dados.json
+32,manicure-lucrativa,Manicure Lucrativa,Beleza e profissões,4,12,27,032-manicure-lucrativa/capa.webp,032-manicure-lucrativa/dados.json
+33,fotografia-celular,Fotografia com Celular,Beleza e profissões,5,13,27,033-fotografia-celular/capa.webp,033-fotografia-celular/dados.json
+34,renda-com-instagram,Renda com Instagram,Renda e marketing,3,14,27,034-renda-com-instagram/capa.webp,034-renda-com-instagram/dados.json
+35,vendas-no-whatsapp,Vendas no WhatsApp,Renda e marketing,4,15,27,035-vendas-no-whatsapp/capa.webp,035-vendas-no-whatsapp/dados.json
+36,afiliados-do-zero,Afiliados do Zero,Renda e marketing,5,9,27,036-afiliados-do-zero/capa.webp,036-afiliados-do-zero/dados.json
+37,anuncios-que-vendem,Anúncios que Vendem,Renda e marketing,3,10,27,037-anuncios-que-vendem/capa.webp,037-anuncios-que-vendem/dados.json
+38,loja-online,Loja Online do Zero,Renda e marketing,4,11,27,038-loja-online/capa.webp,038-loja-online/dados.json
+39,copy-que-converte,Copy que Converte,Renda e marketing,5,12,27,039-copy-que-converte/capa.webp,039-copy-que-converte/dados.json
+40,produtos-digitais,Produtos Digitais,Renda e marketing,3,13,27,040-produtos-digitais/capa.webp,040-produtos-digitais/dados.json
+41,financas-pessoais,Finanças Pessoais,Renda e marketing,4,14,27,041-financas-pessoais/capa.webp,041-financas-pessoais/dados.json
+42,bebe-dormindo-bem,Bebê Dormindo Bem,Família,5,15,27,042-bebe-dormindo-bem/capa.webp,042-bebe-dormindo-bem/dados.json
+43,introducao-alimentar,Introdução Alimentar,Família,3,9,27,043-introducao-alimentar/capa.webp,043-introducao-alimentar/dados.json
+44,criancas-sem-tela,Crianças sem Tela,Família,4,10,27,044-criancas-sem-tela/capa.webp,044-criancas-sem-tela/dados.json
+45,organizacao-da-casa,Organização da Casa,Família,5,11,27,045-organizacao-da-casa/capa.webp,045-organizacao-da-casa/dados.json
+46,relacionamento-forte,Relacionamento Forte,Família,3,12,27,046-relacionamento-forte/capa.webp,046-relacionamento-forte/dados.json
+47,idosos-ativos,Idosos Ativos,Família,4,13,27,047-idosos-ativos/capa.webp,047-idosos-ativos/dados.json
+48,filhos-estudiosos,Filhos Estudiosos,Família,5,14,27,048-filhos-estudiosos/capa.webp,048-filhos-estudiosos/dados.json
+49,adestramento-canino,Adestramento Canino,Pets,3,15,27,049-adestramento-canino/capa.webp,049-adestramento-canino/dados.json
+50,gatos-felizes,Gatos Felizes,Pets,4,9,27,050-gatos-felizes/capa.webp,050-gatos-felizes/dados.json
+51,alimentacao-natural-pet,Alimentação Natural Pet,Pets,5,10,27,051-alimentacao-natural-pet/capa.webp,051-alimentacao-natural-pet/dados.json
+52,filhote-sem-estresse,Filhote sem Estresse,Pets,3,11,27,052-filhote-sem-estresse/capa.webp,052-filhote-sem-estresse/dados.json
+53,truques-com-seu-cao,Truques com seu Cão,Pets,4,12,27,053-truques-com-seu-cao/capa.webp,053-truques-com-seu-cao/dados.json
+54,saude-do-seu-pet,Saúde do seu Pet,Pets,5,13,27,054-saude-do-seu-pet/capa.webp,054-saude-do-seu-pet/dados.json

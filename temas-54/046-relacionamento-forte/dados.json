@@ -1,0 +1,85 @@
+{
+  "numero": 46,
+  "slug": "relacionamento-forte",
+  "categoria": "Família",
+  "categoria_por_idioma": {
+    "pt": "Família",
+    "es": "Familia",
+    "en": "Family",
+    "it": "Famiglia"
+  },
+  "icone": "heart",
+  "destaque": false,
+  "nomes": {
+    "pt": "Relacionamento Forte",
+    "es": "Relación Fuerte",
+    "en": "Strong Relationship",
+    "it": "Relazione Forte"
+  },
+  "descricoes": {
+    "pt": "Comunicação e conexão para fortalecer o casal.",
+    "es": "Comunicación y conexión para fortalecer la pareja.",
+    "en": "Communication and connection to strengthen your relationship.",
+    "it": "Comunicazione e connessione per rafforzare la coppia."
+  },
+  "modulos": 3,
+  "aulas": 12,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-5.webp célula 0 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Relacionamento Forte",
+      "es": "Relación Fuerte",
+      "en": "Strong Relationship",
+      "it": "Relazione Forte"
+    },
+    "subtitulo": {
+      "pt": "Comunicação e conexão para fortalecer o casal.",
+      "es": "Comunicación y conexión para fortalecer la pareja.",
+      "en": "Communication and connection to strengthen your relationship.",
+      "it": "Comunicazione e connessione per rafforzare la coppia."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#e11d48",
+    "cor_secundaria": "#fecdd3",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 3,
+      "quantidade_aulas": 12,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

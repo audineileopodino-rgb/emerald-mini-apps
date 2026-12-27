@@ -1,0 +1,87 @@
+{
+  "numero": 41,
+  "slug": "financas-pessoais",
+  "categoria": "Renda e marketing",
+  "categoria_por_idioma": {
+    "pt": "Renda e marketing",
+    "es": "Ingresos y marketing",
+    "en": "Income & marketing",
+    "it": "Reddito e marketing"
+  },
+  "icone": "wallet",
+  "destaque": false,
+  "nomes": {
+    "pt": "Finanças Pessoais",
+    "es": "Finanzas Personales",
+    "en": "Personal Finance",
+    "it": "Finanze Personali"
+  },
+  "descricoes": {
+    "pt": "Organize o dinheiro, saia das dívidas e comece a guardar.",
+    "es": "Organiza tu dinero, sal de deudas y empieza a ahorrar.",
+    "en": "Organize your money, get out of debt and start saving.",
+    "it": "Organizza i tuoi soldi, esci dai debiti e inizia a risparmiare."
+  },
+  "modulos": 4,
+  "aulas": 14,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-4.webp célula 4 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Finanças Pessoais",
+      "es": "Finanzas Personales",
+      "en": "Personal Finance",
+      "it": "Finanze Personali"
+    },
+    "subtitulo": {
+      "pt": "Organize o dinheiro, saia das dívidas e comece a guardar.",
+      "es": "Organiza tu dinero, sal de deudas y empieza a ahorrar.",
+      "en": "Organize your money, get out of debt and start saving.",
+      "it": "Organizza i tuoi soldi, esci dai debiti e inizia a risparmiare."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#065f46",
+    "cor_secundaria": "#a7f3d0",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 14,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,85 @@
+{
+  "numero": 53,
+  "slug": "truques-com-seu-cao",
+  "categoria": "Pets",
+  "categoria_por_idioma": {
+    "pt": "Pets",
+    "es": "Mascotas",
+    "en": "Pets",
+    "it": "Animali"
+  },
+  "icone": "sparkles",
+  "destaque": false,
+  "nomes": {
+    "pt": "Truques com seu Cão",
+    "es": "Trucos con tu Perro",
+    "en": "Dog Tricks",
+    "it": "Trucchi con il tuo Cane"
+  },
+  "descricoes": {
+    "pt": "Truques divertidos para ensinar brincando.",
+    "es": "Trucos divertidos para enseñar jugando.",
+    "en": "Fun tricks to teach through play.",
+    "it": "Trucchi divertenti da insegnare giocando."
+  },
+  "modulos": 4,
+  "aulas": 12,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-5.webp célula 7 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Truques com seu Cão",
+      "es": "Trucos con tu Perro",
+      "en": "Dog Tricks",
+      "it": "Trucchi con il tuo Cane"
+    },
+    "subtitulo": {
+      "pt": "Truques divertidos para ensinar brincando.",
+      "es": "Trucos divertidos para enseñar jugando.",
+      "en": "Fun tricks to teach through play.",
+      "it": "Trucchi divertenti da insegnare giocando."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#ea580c",
+    "cor_secundaria": "#fed7aa",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 12,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

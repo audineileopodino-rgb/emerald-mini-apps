@@ -1,0 +1,82 @@
+{
+  "numero": 50,
+  "slug": "gatos-felizes",
+  "categoria": "Pets",
+  "categoria_por_idioma": {
+    "pt": "Pets",
+    "es": "Mascotas",
+    "en": "Pets",
+    "it": "Animali"
+  },
+  "icone": "cat",
+  "destaque": false,
+  "nomes": {
+    "pt": "Gatos Felizes",
+    "es": "Gatos Felices",
+    "en": "Happy Cats",
+    "it": "Gatti Felici"
+  },
+  "descricoes": {
+    "pt": "Cuidados, brincadeiras e saúde do seu gato.",
+    "es": "Cuidados, juegos y salud de tu gato.",
+    "en": "Care, play and health for your cat.",
+    "it": "Cure, giochi e salute per il tuo gatto."
+  },
+  "modulos": 4,
+  "aulas": 9,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-5.webp célula 4 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Gatos Felizes",
+      "es": "Gatos Felices",
+      "en": "Happy Cats",
+      "it": "Gatti Felici"
+    },
+    "subtitulo": {
+      "pt": "Cuidados, brincadeiras e saúde do seu gato.",
+      "es": "Cuidados, juegos y salud de tu gato.",
+      "en": "Care, play and health for your cat.",
+      "it": "Cure, giochi e salute per il tuo gatto."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#6d28d9",
+    "cor_secundaria": "#ddd6fe",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 9,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

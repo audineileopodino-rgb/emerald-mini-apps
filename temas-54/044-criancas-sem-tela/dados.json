@@ -1,0 +1,83 @@
+{
+  "numero": 44,
+  "slug": "criancas-sem-tela",
+  "categoria": "Família",
+  "categoria_por_idioma": {
+    "pt": "Família",
+    "es": "Familia",
+    "en": "Family",
+    "it": "Famiglia"
+  },
+  "icone": "puzzle",
+  "destaque": false,
+  "nomes": {
+    "pt": "Crianças sem Tela",
+    "es": "Niños sin Pantalla",
+    "en": "Screen-Free Kids",
+    "it": "Bambini senza Schermo"
+  },
+  "descricoes": {
+    "pt": "Brincadeiras e atividades para tirar as crianças das telas.",
+    "es": "Juegos y actividades para sacar a los niños de las pantallas.",
+    "en": "Games and activities to get kids off screens.",
+    "it": "Giochi e attività per allontanare i bambini dagli schermi."
+  },
+  "modulos": 4,
+  "aulas": 10,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-4.webp célula 7 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Crianças sem Tela",
+      "es": "Niños sin Pantalla",
+      "en": "Screen-Free Kids",
+      "it": "Bambini senza Schermo"
+    },
+    "subtitulo": {
+      "pt": "Brincadeiras e atividades para tirar as crianças das telas.",
+      "es": "Juegos y actividades para sacar a los niños de las pantallas.",
+      "en": "Games and activities to get kids off screens.",
+      "it": "Giochi e attività per allontanare i bambini dagli schermi."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#d97706",
+    "cor_secundaria": "#fde68a",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 4,
+      "quantidade_aulas": 10,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

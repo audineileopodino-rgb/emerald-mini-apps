@@ -1,0 +1,88 @@
+{
+  "numero": 42,
+  "slug": "bebe-dormindo-bem",
+  "categoria": "Família",
+  "categoria_por_idioma": {
+    "pt": "Família",
+    "es": "Familia",
+    "en": "Family",
+    "it": "Famiglia"
+  },
+  "icone": "baby",
+  "destaque": false,
+  "nomes": {
+    "pt": "Bebê Dormindo Bem",
+    "es": "Bebé Durmiendo Bien",
+    "en": "Baby Sleeping Well",
+    "it": "Bebè che Dorme Bene"
+  },
+  "descricoes": {
+    "pt": "Rotina do sono do bebê com carinho e sem choro prolongado.",
+    "es": "Rutina de sueño del bebé con cariño y sin llanto prolongado.",
+    "en": "A baby sleep routine with love and no long crying.",
+    "it": "Routine del sonno del bebè con amore e senza pianti lunghi."
+  },
+  "modulos": 5,
+  "aulas": 15,
+  "preco_sugerido_brl": 27,
+  "capa": "capa.webp",
+  "capa_origem": "atlas-4.webp célula 5 (640x360), foto cinematográfica original do nicho, sem texto na imagem",
+  "campos_editaveis": {
+    "nome_do_negocio": "",
+    "marca": "",
+    "titulo": {
+      "pt": "Bebê Dormindo Bem",
+      "es": "Bebé Durmiendo Bien",
+      "en": "Baby Sleeping Well",
+      "it": "Bebè che Dorme Bene"
+    },
+    "subtitulo": {
+      "pt": "Rotina do sono do bebê com carinho e sem choro prolongado.",
+      "es": "Rutina de sueño del bebé con cariño y sin llanto prolongado.",
+      "en": "A baby sleep routine with love and no long crying.",
+      "it": "Routine del sonno del bebè con amore e senza pianti lunghi."
+    },
+    "preco": 27,
+    "moeda": "BRL",
+    "texto_do_botao": {
+      "pt": "Quero começar agora",
+      "es": "Quiero empezar ahora",
+      "en": "I want to start now",
+      "it": "Voglio iniziare ora"
+    },
+    "cor_principal": "#0284c7",
+    "cor_secundaria": "#bae6fd",
+    "foto_da_capa": "capa.webp",
+    "servicos_modulos": {
+      "quantidade_modulos": 5,
+      "quantidade_aulas": 15,
+      "titulos_das_aulas_pt": [
+        "Começando do jeito certo",
+        "Preparando tudo que você precisa",
+        "O passo a passo principal",
+        "Erros comuns — e como evitar",
+        "Praticando com confiança",
+        "Ajustando os detalhes",
+        "Criando sua rotina",
+        "Subindo de nível",
+        "Revisão completa do caminho",
+        "Técnicas avançadas",
+        "Mantendo o resultado",
+        "Desafio da semana",
+        "Perguntas frequentes",
+        "Plano dos próximos 30 dias",
+        "Conclusão e próximos passos"
+      ]
+    },
+    "depoimentos": [],
+    "perguntas_faq": [],
+    "contato": {
+      "email": "",
+      "whatsapp": "",
+      "site": ""
+    },
+    "checkout_url": "",
+    "pixel_id": ""
+  },
+  "observacao": "depoimentos e perguntas_faq vão vazios de propósito: preencher só com conteúdo real, nunca inventar depoimento."
+}

@@ -1,0 +1,1201 @@
+{
+  "total": 54,
+  "idiomas": [
+    "pt",
+    "es",
+    "en",
+    "it"
+  ],
+  "versoes": 216,
+  "temas": [
+    {
+      "slug": "poder-da-oracao",
+      "category": "Mente e espiritualidade",
+      "icon": "sparkles",
+      "colorA": "#047857",
+      "colorB": "#c9a227",
+      "price": 27,
+      "names": {
+        "pt": "Poder da Oração",
+        "es": "Poder de la Oración",
+        "en": "Power of Prayer",
+        "it": "Potere della Preghiera"
+      },
+      "taglines": {
+        "pt": "Orações guiadas, devocionais e plano de 7 dias para fortalecer sua fé.",
+        "es": "Oraciones guiadas, devocionales y plan de 7 días para fortalecer tu fe.",
+        "en": "Guided prayers, devotionals and a 7-day plan to strengthen your faith.",
+        "it": "Preghiere guidate, devozionali e piano di 7 giorni per rafforzare la tua fede."
+      },
+      "modules": 3,
+      "lessons": 9,
+      "featured": true
+    },
+    {
+      "slug": "anti-ansiedade",
+      "category": "Mente e espiritualidade",
+      "icon": "leaf",
+      "colorA": "#0f766e",
+      "colorB": "#5eead4",
+      "price": 27,
+      "names": {
+        "pt": "Anti-Ansiedade",
+        "es": "Anti-Ansiedad",
+        "en": "Calm Mind",
+        "it": "Anti-Ansia"
+      },
+      "taglines": {
+        "pt": "Respiração, áudios guiados e exercícios para acalmar a mente.",
+        "es": "Respiración, audios guiados y ejercicios para calmar la mente.",
+        "en": "Breathing, guided audios and exercises to calm your mind.",
+        "it": "Respirazione, audio guidati ed esercizi per calmare la mente."
+      },
+      "modules": 4,
+      "lessons": 10
+    },
+    {
+      "slug": "sono-profundo",
+      "category": "Mente e espiritualidade",
+      "icon": "moon",
+      "colorA": "#1e3a5f",
+      "colorB": "#7dd3fc",
+      "price": 27,
+      "names": {
+        "pt": "Sono Profundo",
+        "es": "Sueño Profundo",
+        "en": "Deep Sleep",
+        "it": "Sonno Profondo"
+      },
+      "taglines": {
+        "pt": "Rotina da noite e áudios para dormir bem e acordar renovado.",
+        "es": "Rutina de la noche y audios para dormir bien y despertar renovado.",
+        "en": "A nighttime routine and audios to sleep well and wake up renewed.",
+        "it": "Routine della sera e audio per dormire bene e svegliarti rigenerato."
+      },
+      "modules": 5,
+      "lessons": 11
+    },
+    {
+      "slug": "gratidao-diaria",
+      "category": "Mente e espiritualidade",
+      "icon": "sun",
+      "colorA": "#b45309",
+      "colorB": "#fbbf24",
+      "price": 27,
+      "names": {
+        "pt": "Gratidão Diária",
+        "es": "Gratitud Diaria",
+        "en": "Daily Gratitude",
+        "it": "Gratitudine Quotidiana"
+      },
+      "taglines": {
+        "pt": "Um exercício de gratidão por dia, com diário guiado no celular.",
+        "es": "Un ejercicio de gratitud por día, con diario guiado en tu celular.",
+        "en": "One gratitude exercise a day, with a guided journal on your phone.",
+        "it": "Un esercizio di gratitudine al giorno, con diario guidato sul cellulare."
+      },
+      "modules": 3,
+      "lessons": 12
+    },
+    {
+      "slug": "meditacao-guiada",
+      "category": "Mente e espiritualidade",
+      "icon": "flower",
+      "colorA": "#6d28d9",
+      "colorB": "#c4b5fd",
+      "price": 27,
+      "names": {
+        "pt": "Meditação Guiada",
+        "es": "Meditación Guiada",
+        "en": "Guided Meditation",
+        "it": "Meditazione Guidata"
+      },
+      "taglines": {
+        "pt": "Meditações curtas para manhã, pausa do dia e noite.",
+        "es": "Meditaciones cortas para la mañana, la pausa del día y la noche.",
+        "en": "Short meditations for the morning, a midday pause and the night.",
+        "it": "Meditazioni brevi per la mattina, la pausa del giorno e la sera."
+      },
+      "modules": 4,
+      "lessons": 13
+    },
+    {
+      "slug": "foco-e-disciplina",
+      "category": "Mente e espiritualidade",
+      "icon": "target",
+      "colorA": "#065f46",
+      "colorB": "#34d399",
+      "price": 27,
+      "names": {
+        "pt": "Foco e Disciplina",
+        "es": "Enfoque y Disciplina",
+        "en": "Focus & Discipline",
+        "it": "Focus e Disciplina"
+      },
+      "taglines": {
+        "pt": "Método simples para sair da procrastinação e cumprir suas metas.",
+        "es": "Método simple para salir de la procrastinación y cumplir tus metas.",
+        "en": "A simple method to stop procrastinating and hit your goals.",
+        "it": "Un metodo semplice per smettere di procrastinare e raggiungere i tuoi obiettivi."
+      },
+      "modules": 5,
+      "lessons": 14
+    },
+    {
+      "slug": "inteligencia-emocional",
+      "category": "Mente e espiritualidade",
+      "icon": "heart",
+      "colorA": "#be185d",
+      "colorB": "#f9a8d4",
+      "price": 27,
+      "names": {
+        "pt": "Inteligência Emocional",
+        "es": "Inteligencia Emocional",
+        "en": "Emotional Intelligence",
+        "it": "Intelligenza Emotiva"
+      },
+      "taglines": {
+        "pt": "Entenda suas emoções e responda com calma em qualquer situação.",
+        "es": "Entiende tus emociones y responde con calma en cualquier situación.",
+        "en": "Understand your emotions and respond calmly in any situation.",
+        "it": "Capisci le tue emozioni e rispondi con calma in ogni situazione."
+      },
+      "modules": 3,
+      "lessons": 15
+    },
+    {
+      "slug": "mente-prospera",
+      "category": "Mente e espiritualidade",
+      "icon": "gem",
+      "colorA": "#047857",
+      "colorB": "#f59e0b",
+      "price": 27,
+      "names": {
+        "pt": "Mente Próspera",
+        "es": "Mente Próspera",
+        "en": "Prosperous Mind",
+        "it": "Mente Prospera"
+      },
+      "taglines": {
+        "pt": "Mentalidade, hábitos e decisões de quem constrói prosperidade.",
+        "es": "Mentalidad, hábitos y decisiones de quien construye prosperidad.",
+        "en": "The mindset, habits and decisions of people who build prosperity.",
+        "it": "Mentalità, abitudini e decisioni di chi costruisce prosperità."
+      },
+      "modules": 4,
+      "lessons": 9
+    },
+    {
+      "slug": "pilates-em-casa",
+      "category": "Saúde e forma",
+      "icon": "activity",
+      "colorA": "#0e7490",
+      "colorB": "#67e8f9",
+      "price": 27,
+      "names": {
+        "pt": "Pilates em Casa",
+        "es": "Pilates en Casa",
+        "en": "Pilates at Home",
+        "it": "Pilates a Casa"
+      },
+      "taglines": {
+        "pt": "Aulas guiadas de pilates sem sair de casa, do zero ao avançado.",
+        "es": "Clases guiadas de pilates sin salir de casa, de cero a avanzado.",
+        "en": "Guided Pilates classes without leaving home, from zero to advanced.",
+        "it": "Lezioni guidate di pilates senza uscire di casa, da zero ad avanzato."
+      },
+      "modules": 5,
+      "lessons": 10
+    },
+    {
+      "slug": "treino-15-minutos",
+      "category": "Saúde e forma",
+      "icon": "timer",
+      "colorA": "#dc2626",
+      "colorB": "#fb923c",
+      "price": 27,
+      "names": {
+        "pt": "Treino em 15 Minutos",
+        "es": "Entrenamiento en 15 Minutos",
+        "en": "15-Minute Workout",
+        "it": "Allenamento in 15 Minuti"
+      },
+      "taglines": {
+        "pt": "Treinos rápidos e completos para dias corridos.",
+        "es": "Entrenamientos rápidos y completos para días corridos.",
+        "en": "Fast, complete workouts for busy days.",
+        "it": "Allenamenti rapidi e completi per le giornate piene."
+      },
+      "modules": 3,
+      "lessons": 11
+    },
+    {
+      "slug": "barriga-chapada",
+      "category": "Saúde e forma",
+      "icon": "flame",
+      "colorA": "#ea580c",
+      "colorB": "#facc15",
+      "price": 27,
+      "names": {
+        "pt": "Barriga Chapada",
+        "es": "Abdomen Plano",
+        "en": "Flat Belly",
+        "it": "Pancia Piatta"
+      },
+      "taglines": {
+        "pt": "Plano de exercícios e hábitos para reduzir medidas com saúde.",
+        "es": "Plan de ejercicios y hábitos para reducir medidas con salud.",
+        "en": "An exercise and habits plan to slim down in a healthy way.",
+        "it": "Piano di esercizi e abitudini per ridurre le misure in modo sano."
+      },
+      "modules": 4,
+      "lessons": 12
+    },
+    {
+      "slug": "yoga-iniciantes",
+      "category": "Saúde e forma",
+      "icon": "flower",
+      "colorA": "#15803d",
+      "colorB": "#86efac",
+      "price": 27,
+      "names": {
+        "pt": "Yoga para Iniciantes",
+        "es": "Yoga para Principiantes",
+        "en": "Yoga for Beginners",
+        "it": "Yoga per Principianti"
+      },
+      "taglines": {
+        "pt": "Posturas simples, respiração e relaxamento passo a passo.",
+        "es": "Posturas simples, respiración y relajación paso a paso.",
+        "en": "Simple poses, breathing and relaxation, step by step.",
+        "it": "Posizioni semplici, respirazione e rilassamento passo dopo passo."
+      },
+      "modules": 5,
+      "lessons": 13
+    },
+    {
+      "slug": "alongamento-diario",
+      "category": "Saúde e forma",
+      "icon": "move",
+      "colorA": "#0369a1",
+      "colorB": "#7dd3fc",
+      "price": 27,
+      "names": {
+        "pt": "Alongamento Diário",
+        "es": "Estiramiento Diario",
+        "en": "Daily Stretching",
+        "it": "Stretching Quotidiano"
+      },
+      "taglines": {
+        "pt": "10 minutos por dia para soltar o corpo e aliviar tensões.",
+        "es": "10 minutos por día para soltar el cuerpo y aliviar tensiones.",
+        "en": "10 minutes a day to loosen your body and ease tension.",
+        "it": "10 minuti al giorno per sciogliere il corpo e alleviare le tensioni."
+      },
+      "modules": 3,
+      "lessons": 14
+    },
+    {
+      "slug": "postura-e-coluna",
+      "category": "Saúde e forma",
+      "icon": "align",
+      "colorA": "#334155",
+      "colorB": "#94a3b8",
+      "price": 27,
+      "names": {
+        "pt": "Postura e Coluna",
+        "es": "Postura y Columna",
+        "en": "Posture & Spine",
+        "it": "Postura e Schiena"
+      },
+      "taglines": {
+        "pt": "Exercícios para corrigir a postura e cuidar da coluna.",
+        "es": "Ejercicios para corregir la postura y cuidar tu columna.",
+        "en": "Exercises to fix your posture and take care of your spine.",
+        "it": "Esercizi per correggere la postura e prenderti cura della schiena."
+      },
+      "modules": 4,
+      "lessons": 15
+    },
+    {
+      "slug": "corrida-do-zero",
+      "category": "Saúde e forma",
+      "icon": "footprints",
+      "colorA": "#b91c1c",
+      "colorB": "#fca5a5",
+      "price": 27,
+      "names": {
+        "pt": "Corrida do Zero",
+        "es": "Correr desde Cero",
+        "en": "Run from Zero",
+        "it": "Corsa da Zero"
+      },
+      "taglines": {
+        "pt": "Do sofá aos primeiros 5 km com plano semanal guiado.",
+        "es": "Del sofá a tus primeros 5 km con un plan semanal guiado.",
+        "en": "From the couch to your first 5K with a guided weekly plan.",
+        "it": "Dal divano ai tuoi primi 5 km con un piano settimanale guidato."
+      },
+      "modules": 5,
+      "lessons": 9
+    },
+    {
+      "slug": "forca-em-casa",
+      "category": "Saúde e forma",
+      "icon": "dumbbell",
+      "colorA": "#1f2937",
+      "colorB": "#f59e0b",
+      "price": 27,
+      "names": {
+        "pt": "Força em Casa",
+        "es": "Fuerza en Casa",
+        "en": "Strength at Home",
+        "it": "Forza a Casa"
+      },
+      "taglines": {
+        "pt": "Musculação com peso do corpo e equipamentos simples.",
+        "es": "Musculación con el peso del cuerpo y equipos simples.",
+        "en": "Strength training with body weight and simple equipment.",
+        "it": "Allenamento di forza con il peso del corpo e attrezzi semplici."
+      },
+      "modules": 3,
+      "lessons": 10
+    },
+    {
+      "slug": "mobilidade-40-mais",
+      "category": "Saúde e forma",
+      "icon": "heart-pulse",
+      "colorA": "#0f766e",
+      "colorB": "#2dd4bf",
+      "price": 27,
+      "names": {
+        "pt": "Mobilidade 40+",
+        "es": "Movilidad 40+",
+        "en": "Mobility 40+",
+        "it": "Mobilità 40+"
+      },
+      "taglines": {
+        "pt": "Movimento, equilíbrio e energia para viver bem depois dos 40.",
+        "es": "Movimiento, equilibrio y energía para vivir bien después de los 40.",
+        "en": "Movement, balance and energy to live well after 40.",
+        "it": "Movimento, equilibrio ed energia per vivere bene dopo i 40."
+      },
+      "modules": 4,
+      "lessons": 11
+    },
+    {
+      "slug": "receitas-fit",
+      "category": "Culinária",
+      "icon": "salad",
+      "colorA": "#16a34a",
+      "colorB": "#a3e635",
+      "price": 27,
+      "names": {
+        "pt": "Receitas Fit",
+        "es": "Recetas Fit",
+        "en": "Fit Recipes",
+        "it": "Ricette Fit"
+      },
+      "taglines": {
+        "pt": "Receitas leves, gostosas e rápidas para o dia a dia.",
+        "es": "Recetas ligeras, ricas y rápidas para el día a día.",
+        "en": "Light, tasty and quick recipes for every day.",
+        "it": "Ricette leggere, gustose e veloci per ogni giorno."
+      },
+      "modules": 5,
+      "lessons": 12
+    },
+    {
+      "slug": "marmitas-da-semana",
+      "category": "Culinária",
+      "icon": "utensils",
+      "colorA": "#c2410c",
+      "colorB": "#fdba74",
+      "price": 27,
+      "names": {
+        "pt": "Marmitas da Semana",
+        "es": "Comidas de la Semana",
+        "en": "Weekly Meal Prep",
+        "it": "Pasti della Settimana"
+      },
+      "taglines": {
+        "pt": "Cardápio completo e lista de compras para a semana inteira.",
+        "es": "Menú completo y lista de compras para toda la semana.",
+        "en": "A complete menu and shopping list for the whole week.",
+        "it": "Menu completo e lista della spesa per tutta la settimana."
+      },
+      "modules": 3,
+      "lessons": 13
+    },
+    {
+      "slug": "doces-sem-acucar",
+      "category": "Culinária",
+      "icon": "cake",
+      "colorA": "#db2777",
+      "colorB": "#fbcfe8",
+      "price": 27,
+      "names": {
+        "pt": "Doces sem Açúcar",
+        "es": "Dulces sin Azúcar",
+        "en": "Sugar-Free Sweets",
+        "it": "Dolci senza Zucchero"
+      },
+      "taglines": {
+        "pt": "Sobremesas deliciosas sem açúcar e sem culpa.",
+        "es": "Postres deliciosos sin azúcar y sin culpa.",
+        "en": "Delicious desserts with no sugar and no guilt.",
+        "it": "Dolci deliziosi senza zucchero e senza sensi di colpa."
+      },
+      "modules": 4,
+      "lessons": 14
+    },
+    {
+      "slug": "air-fryer-facil",
+      "category": "Culinária",
+      "icon": "chef",
+      "colorA": "#92400e",
+      "colorB": "#fbbf24",
+      "price": 27,
+      "names": {
+        "pt": "Air Fryer Fácil",
+        "es": "Freidora de Aire Fácil",
+        "en": "Easy Air Fryer",
+        "it": "Friggitrice ad Aria Facile"
+      },
+      "taglines": {
+        "pt": "Receitas práticas na air fryer para toda a família.",
+        "es": "Recetas prácticas en la freidora de aire para toda la familia.",
+        "en": "Practical air fryer recipes for the whole family.",
+        "it": "Ricette pratiche con la friggitrice ad aria per tutta la famiglia."
+      },
+      "modules": 5,
+      "lessons": 15
+    },
+    {
+      "slug": "paes-artesanais",
+      "category": "Culinária",
+      "icon": "wheat",
+      "colorA": "#a16207",
+      "colorB": "#fde68a",
+      "price": 27,
+      "names": {
+        "pt": "Pães Artesanais",
+        "es": "Panes Artesanales",
+        "en": "Artisan Breads",
+        "it": "Pani Artigianali"
+      },
+      "taglines": {
+        "pt": "Fermentação, massas e pães de padaria feitos em casa.",
+        "es": "Fermentación, masas y panes de panadería hechos en casa.",
+        "en": "Fermentation, doughs and bakery-style breads made at home.",
+        "it": "Fermentazione, impasti e pani da forno fatti in casa."
+      },
+      "modules": 3,
+      "lessons": 9
+    },
+    {
+      "slug": "comida-de-verdade",
+      "category": "Culinária",
+      "icon": "carrot",
+      "colorA": "#15803d",
+      "colorB": "#f97316",
+      "price": 27,
+      "names": {
+        "pt": "Comida de Verdade",
+        "es": "Comida Real",
+        "en": "Real Food",
+        "it": "Cibo Vero"
+      },
+      "taglines": {
+        "pt": "Alimentação simples e natural, sem dietas malucas.",
+        "es": "Alimentación simple y natural, sin dietas locas.",
+        "en": "Simple, natural eating, with no crazy diets.",
+        "it": "Alimentazione semplice e naturale, senza diete folli."
+      },
+      "modules": 4,
+      "lessons": 10
+    },
+    {
+      "slug": "sucos-e-shakes",
+      "category": "Culinária",
+      "icon": "cup",
+      "colorA": "#0891b2",
+      "colorB": "#a5f3fc",
+      "price": 27,
+      "names": {
+        "pt": "Sucos e Shakes",
+        "es": "Jugos y Batidos",
+        "en": "Juices & Shakes",
+        "it": "Succhi e Frullati"
+      },
+      "taglines": {
+        "pt": "Bebidas nutritivas para energia, pele e disposição.",
+        "es": "Bebidas nutritivas para energía, piel y disposición.",
+        "en": "Nutritious drinks for energy, skin and vitality.",
+        "it": "Bevande nutrienti per energia, pelle e vitalità."
+      },
+      "modules": 5,
+      "lessons": 11
+    },
+    {
+      "slug": "churrasco-em-casa",
+      "category": "Culinária",
+      "icon": "flame",
+      "colorA": "#7f1d1d",
+      "colorB": "#ef4444",
+      "price": 27,
+      "names": {
+        "pt": "Churrasco em Casa",
+        "es": "Asado en Casa",
+        "en": "BBQ at Home",
+        "it": "Grigliata a Casa"
+      },
+      "taglines": {
+        "pt": "Cortes, temperos, ponto da carne e acompanhamentos.",
+        "es": "Cortes, condimentos, punto de la carne y acompañamientos.",
+        "en": "Cuts, seasonings, meat doneness and side dishes.",
+        "it": "Tagli, condimenti, cottura della carne e contorni."
+      },
+      "modules": 3,
+      "lessons": 12
+    },
+    {
+      "slug": "maquiagem-do-zero",
+      "category": "Beleza e profissões",
+      "icon": "sparkle",
+      "colorA": "#be185d",
+      "colorB": "#f472b6",
+      "price": 27,
+      "names": {
+        "pt": "Maquiagem do Zero",
+        "es": "Maquillaje desde Cero",
+        "en": "Makeup from Zero",
+        "it": "Trucco da Zero"
+      },
+      "taglines": {
+        "pt": "Do básico ao glam, com lista de produtos acessíveis.",
+        "es": "De lo básico al glam, con lista de productos accesibles.",
+        "en": "From basic to glam, with a list of affordable products.",
+        "it": "Dal basic al glam, con una lista di prodotti accessibili."
+      },
+      "modules": 4,
+      "lessons": 13
+    },
+    {
+      "slug": "unhas-em-gel",
+      "category": "Beleza e profissões",
+      "icon": "hand",
+      "colorA": "#9333ea",
+      "colorB": "#e9d5ff",
+      "price": 27,
+      "names": {
+        "pt": "Unhas em Gel",
+        "es": "Uñas en Gel",
+        "en": "Gel Nails",
+        "it": "Unghie in Gel"
+      },
+      "taglines": {
+        "pt": "Técnica completa para atender clientes ou fazer em você.",
+        "es": "Técnica completa para atender clientes o hacértelas tú.",
+        "en": "The complete technique to serve clients or do your own nails.",
+        "it": "La tecnica completa per lavorare con le clienti o fartele da sola."
+      },
+      "modules": 5,
+      "lessons": 14
+    },
+    {
+      "slug": "cabelo-em-casa",
+      "category": "Beleza e profissões",
+      "icon": "scissors",
+      "colorA": "#9a3412",
+      "colorB": "#fed7aa",
+      "price": 27,
+      "names": {
+        "pt": "Cabelo em Casa",
+        "es": "Cabello en Casa",
+        "en": "Hair at Home",
+        "it": "Capelli a Casa"
+      },
+      "taglines": {
+        "pt": "Cronograma capilar, tratamentos e finalização profissional.",
+        "es": "Cronograma capilar, tratamientos y acabado profesional.",
+        "en": "Hair schedule, treatments and a professional finish.",
+        "it": "Programma capelli, trattamenti e finitura professionale."
+      },
+      "modules": 3,
+      "lessons": 15
+    },
+    {
+      "slug": "sobrancelhas-perfeitas",
+      "category": "Beleza e profissões",
+      "icon": "eye",
+      "colorA": "#44403c",
+      "colorB": "#d6d3d1",
+      "price": 27,
+      "names": {
+        "pt": "Sobrancelhas Perfeitas",
+        "es": "Cejas Perfectas",
+        "en": "Perfect Brows",
+        "it": "Sopracciglia Perfette"
+      },
+      "taglines": {
+        "pt": "Design, mapeamento e henna passo a passo.",
+        "es": "Diseño, mapeo y henna paso a paso.",
+        "en": "Design, mapping and henna, step by step.",
+        "it": "Design, mappatura e henna passo dopo passo."
+      },
+      "modules": 4,
+      "lessons": 9
+    },
+    {
+      "slug": "barbeiro-profissional",
+      "category": "Beleza e profissões",
+      "icon": "scissors",
+      "colorA": "#111827",
+      "colorB": "#9ca3af",
+      "price": 27,
+      "names": {
+        "pt": "Barbeiro Profissional",
+        "es": "Barbero Profesional",
+        "en": "Professional Barber",
+        "it": "Barbiere Professionista"
+      },
+      "taglines": {
+        "pt": "Cortes, degradê e barba para trabalhar na área.",
+        "es": "Cortes, degradado y barba para trabajar en el área.",
+        "en": "Cuts, fades and beards to work in the trade.",
+        "it": "Tagli, sfumature e barba per lavorare nel settore."
+      },
+      "modules": 5,
+      "lessons": 10
+    },
+    {
+      "slug": "estetica-facial",
+      "category": "Beleza e profissões",
+      "icon": "flower",
+      "colorA": "#0d9488",
+      "colorB": "#99f6e4",
+      "price": 27,
+      "names": {
+        "pt": "Estética Facial",
+        "es": "Estética Facial",
+        "en": "Facial Aesthetics",
+        "it": "Estetica del Viso"
+      },
+      "taglines": {
+        "pt": "Limpeza de pele e protocolos faciais completos.",
+        "es": "Limpieza de piel y protocolos faciales completos.",
+        "en": "Skin cleansing and complete facial protocols.",
+        "it": "Pulizia della pelle e protocolli viso completi."
+      },
+      "modules": 3,
+      "lessons": 11
+    },
+    {
+      "slug": "manicure-lucrativa",
+      "category": "Beleza e profissões",
+      "icon": "hand",
+      "colorA": "#e11d48",
+      "colorB": "#fda4af",
+      "price": 27,
+      "names": {
+        "pt": "Manicure Lucrativa",
+        "es": "Manicura Rentable",
+        "en": "Profitable Manicure",
+        "it": "Manicure Redditizia"
+      },
+      "taglines": {
+        "pt": "Técnica, precificação e agenda cheia de clientes.",
+        "es": "Técnica, precios y agenda llena de clientes.",
+        "en": "Technique, pricing and a calendar full of clients.",
+        "it": "Tecnica, prezzi e agenda piena di clienti."
+      },
+      "modules": 4,
+      "lessons": 12
+    },
+    {
+      "slug": "fotografia-celular",
+      "category": "Beleza e profissões",
+      "icon": "camera",
+      "colorA": "#1d4ed8",
+      "colorB": "#93c5fd",
+      "price": 27,
+      "names": {
+        "pt": "Fotografia com Celular",
+        "es": "Fotografía con Celular",
+        "en": "Phone Photography",
+        "it": "Fotografia con il Cellulare"
+      },
+      "taglines": {
+        "pt": "Fotos profissionais usando só o seu celular.",
+        "es": "Fotos profesionales usando solo tu celular.",
+        "en": "Professional photos using only your phone.",
+        "it": "Foto professionali usando solo il tuo cellulare."
+      },
+      "modules": 5,
+      "lessons": 13
+    },
+    {
+      "slug": "renda-com-instagram",
+      "category": "Renda e marketing",
+      "icon": "instagram",
+      "colorA": "#c026d3",
+      "colorB": "#f0abfc",
+      "price": 27,
+      "names": {
+        "pt": "Renda com Instagram",
+        "es": "Ingresos con Instagram",
+        "en": "Income with Instagram",
+        "it": "Reddito con Instagram"
+      },
+      "taglines": {
+        "pt": "Conteúdo, audiência e vendas usando seu perfil.",
+        "es": "Contenido, audiencia y ventas usando tu perfil.",
+        "en": "Content, audience and sales using your profile.",
+        "it": "Contenuti, pubblico e vendite usando il tuo profilo."
+      },
+      "modules": 3,
+      "lessons": 14
+    },
+    {
+      "slug": "vendas-no-whatsapp",
+      "category": "Renda e marketing",
+      "icon": "message",
+      "colorA": "#16a34a",
+      "colorB": "#4ade80",
+      "price": 27,
+      "names": {
+        "pt": "Vendas no WhatsApp",
+        "es": "Ventas por WhatsApp",
+        "en": "WhatsApp Sales",
+        "it": "Vendite su WhatsApp"
+      },
+      "taglines": {
+        "pt": "Scripts e rotina para vender todos os dias no WhatsApp.",
+        "es": "Guiones y rutina para vender todos los días por WhatsApp.",
+        "en": "Scripts and a routine to sell every day on WhatsApp.",
+        "it": "Script e routine per vendere ogni giorno su WhatsApp."
+      },
+      "modules": 4,
+      "lessons": 15
+    },
+    {
+      "slug": "afiliados-do-zero",
+      "category": "Renda e marketing",
+      "icon": "link",
+      "colorA": "#7c3aed",
+      "colorB": "#c4b5fd",
+      "price": 27,
+      "names": {
+        "pt": "Afiliados do Zero",
+        "es": "Afiliados desde Cero",
+        "en": "Affiliates from Zero",
+        "it": "Affiliazioni da Zero"
+      },
+      "taglines": {
+        "pt": "Primeiros passos para vender produtos de terceiros.",
+        "es": "Primeros pasos para vender productos de terceros.",
+        "en": "First steps to sell other people's products.",
+        "it": "Primi passi per vendere prodotti di altri."
+      },
+      "modules": 5,
+      "lessons": 9
+    },
+    {
+      "slug": "anuncios-que-vendem",
+      "category": "Renda e marketing",
+      "icon": "megaphone",
+      "colorA": "#0369a1",
+      "colorB": "#38bdf8",
+      "price": 27,
+      "names": {
+        "pt": "Anúncios que Vendem",
+        "es": "Anuncios que Venden",
+        "en": "Ads that Sell",
+        "it": "Annunci che Vendono"
+      },
+      "taglines": {
+        "pt": "Meta Ads e Google Ads explicados em linguagem simples.",
+        "es": "Meta Ads y Google Ads explicados en lenguaje simple.",
+        "en": "Meta Ads and Google Ads explained in simple language.",
+        "it": "Meta Ads e Google Ads spiegati in linguaggio semplice."
+      },
+      "modules": 3,
+      "lessons": 10
+    },
+    {
+      "slug": "loja-online",
+      "category": "Renda e marketing",
+      "icon": "store",
+      "colorA": "#ea580c",
+      "colorB": "#ffedd5",
+      "price": 27,
+      "names": {
+        "pt": "Loja Online do Zero",
+        "es": "Tienda Online desde Cero",
+        "en": "Online Store from Zero",
+        "it": "Negozio Online da Zero"
+      },
+      "taglines": {
+        "pt": "Monte sua loja, cadastre produtos e faça a primeira venda.",
+        "es": "Arma tu tienda, registra productos y haz tu primera venta.",
+        "en": "Set up your store, add products and make your first sale.",
+        "it": "Apri il tuo negozio, aggiungi prodotti e fai la prima vendita."
+      },
+      "modules": 4,
+      "lessons": 11
+    },
+    {
+      "slug": "copy-que-converte",
+      "category": "Renda e marketing",
+      "icon": "pen",
+      "colorA": "#b45309",
+      "colorB": "#fcd34d",
+      "price": 27,
+      "names": {
+        "pt": "Copy que Converte",
+        "es": "Copy que Convierte",
+        "en": "Copy that Converts",
+        "it": "Copy che Converte"
+      },
+      "taglines": {
+        "pt": "Textos de venda que fazem a pessoa clicar e comprar.",
+        "es": "Textos de venta que hacen que la persona haga clic y compre.",
+        "en": "Sales copy that makes people click and buy.",
+        "it": "Testi di vendita che fanno cliccare e comprare."
+      },
+      "modules": 5,
+      "lessons": 12
+    },
+    {
+      "slug": "produtos-digitais",
+      "category": "Renda e marketing",
+      "icon": "package",
+      "colorA": "#047857",
+      "colorB": "#6ee7b7",
+      "price": 27,
+      "names": {
+        "pt": "Produtos Digitais",
+        "es": "Productos Digitales",
+        "en": "Digital Products",
+        "it": "Prodotti Digitali"
+      },
+      "taglines": {
+        "pt": "Crie e venda seu primeiro produto digital do zero.",
+        "es": "Crea y vende tu primer producto digital desde cero.",
+        "en": "Create and sell your first digital product from zero.",
+        "it": "Crea e vendi il tuo primo prodotto digitale da zero."
+      },
+      "modules": 3,
+      "lessons": 13
+    },
+    {
+      "slug": "financas-pessoais",
+      "category": "Renda e marketing",
+      "icon": "wallet",
+      "colorA": "#065f46",
+      "colorB": "#a7f3d0",
+      "price": 27,
+      "names": {
+        "pt": "Finanças Pessoais",
+        "es": "Finanzas Personales",
+        "en": "Personal Finance",
+        "it": "Finanze Personali"
+      },
+      "taglines": {
+        "pt": "Organize o dinheiro, saia das dívidas e comece a guardar.",
+        "es": "Organiza tu dinero, sal de deudas y empieza a ahorrar.",
+        "en": "Organize your money, get out of debt and start saving.",
+        "it": "Organizza i tuoi soldi, esci dai debiti e inizia a risparmiare."
+      },
+      "modules": 4,
+      "lessons": 14
+    },
+    {
+      "slug": "bebe-dormindo-bem",
+      "category": "Família",
+      "icon": "baby",
+      "colorA": "#0284c7",
+      "colorB": "#bae6fd",
+      "price": 27,
+      "names": {
+        "pt": "Bebê Dormindo Bem",
+        "es": "Bebé Durmiendo Bien",
+        "en": "Baby Sleeping Well",
+        "it": "Bebè che Dorme Bene"
+      },
+      "taglines": {
+        "pt": "Rotina do sono do bebê com carinho e sem choro prolongado.",
+        "es": "Rutina de sueño del bebé con cariño y sin llanto prolongado.",
+        "en": "A baby sleep routine with love and no long crying.",
+        "it": "Routine del sonno del bebè con amore e senza pianti lunghi."
+      },
+      "modules": 5,
+      "lessons": 15
+    },
+    {
+      "slug": "introducao-alimentar",
+      "category": "Família",
+      "icon": "apple",
+      "colorA": "#65a30d",
+      "colorB": "#d9f99d",
+      "price": 27,
+      "names": {
+        "pt": "Introdução Alimentar",
+        "es": "Alimentación Complementaria",
+        "en": "Baby Food Introduction",
+        "it": "Svezzamento"
+      },
+      "taglines": {
+        "pt": "Cardápios e cuidados para os primeiros alimentos do bebê.",
+        "es": "Menús y cuidados para los primeros alimentos del bebé.",
+        "en": "Menus and care for your baby's first foods.",
+        "it": "Menu e cure per i primi alimenti del bebè."
+      },
+      "modules": 3,
+      "lessons": 9
+    },
+    {
+      "slug": "criancas-sem-tela",
+      "category": "Família",
+      "icon": "puzzle",
+      "colorA": "#d97706",
+      "colorB": "#fde68a",
+      "price": 27,
+      "names": {
+        "pt": "Crianças sem Tela",
+        "es": "Niños sin Pantalla",
+        "en": "Screen-Free Kids",
+        "it": "Bambini senza Schermo"
+      },
+      "taglines": {
+        "pt": "Brincadeiras e atividades para tirar as crianças das telas.",
+        "es": "Juegos y actividades para sacar a los niños de las pantallas.",
+        "en": "Games and activities to get kids off screens.",
+        "it": "Giochi e attività per allontanare i bambini dagli schermi."
+      },
+      "modules": 4,
+      "lessons": 10
+    },
+    {
+      "slug": "organizacao-da-casa",
+      "category": "Família",
+      "icon": "home",
+      "colorA": "#0f766e",
+      "colorB": "#5eead4",
+      "price": 27,
+      "names": {
+        "pt": "Organização da Casa",
+        "es": "Organización del Hogar",
+        "en": "Home Organization",
+        "it": "Organizzazione della Casa"
+      },
+      "taglines": {
+        "pt": "Método simples para a casa ficar em ordem sem esforço.",
+        "es": "Método simple para que la casa quede en orden sin esfuerzo.",
+        "en": "A simple method to keep your home tidy without effort.",
+        "it": "Un metodo semplice per tenere casa in ordine senza fatica."
+      },
+      "modules": 5,
+      "lessons": 11
+    },
+    {
+      "slug": "relacionamento-forte",
+      "category": "Família",
+      "icon": "heart",
+      "colorA": "#e11d48",
+      "colorB": "#fecdd3",
+      "price": 27,
+      "names": {
+        "pt": "Relacionamento Forte",
+        "es": "Relación Fuerte",
+        "en": "Strong Relationship",
+        "it": "Relazione Forte"
+      },
+      "taglines": {
+        "pt": "Comunicação e conexão para fortalecer o casal.",
+        "es": "Comunicación y conexión para fortalecer la pareja.",
+        "en": "Communication and connection to strengthen your relationship.",
+        "it": "Comunicazione e connessione per rafforzare la coppia."
+      },
+      "modules": 3,
+      "lessons": 12
+    },
+    {
+      "slug": "idosos-ativos",
+      "category": "Família",
+      "icon": "heart-pulse",
+      "colorA": "#15803d",
+      "colorB": "#bbf7d0",
+      "price": 27,
+      "names": {
+        "pt": "Idosos Ativos",
+        "es": "Mayores Activos",
+        "en": "Active Seniors",
+        "it": "Anziani Attivi"
+      },
+      "taglines": {
+        "pt": "Exercícios leves, memória e bem-estar na terceira idade.",
+        "es": "Ejercicios suaves, memoria y bienestar en la tercera edad.",
+        "en": "Gentle exercises, memory and well-being for seniors.",
+        "it": "Esercizi leggeri, memoria e benessere per gli anziani."
+      },
+      "modules": 4,
+      "lessons": 13
+    },
+    {
+      "slug": "filhos-estudiosos",
+      "category": "Família",
+      "icon": "book",
+      "colorA": "#4338ca",
+      "colorB": "#a5b4fc",
+      "price": 27,
+      "names": {
+        "pt": "Filhos Estudiosos",
+        "es": "Hijos Estudiosos",
+        "en": "Kids Who Love Studying",
+        "it": "Figli Studiosi"
+      },
+      "taglines": {
+        "pt": "Rotina de estudos e leitura para crianças e adolescentes.",
+        "es": "Rutina de estudio y lectura para niños y adolescentes.",
+        "en": "A study and reading routine for kids and teens.",
+        "it": "Routine di studio e lettura per bambini e ragazzi."
+      },
+      "modules": 5,
+      "lessons": 14
+    },
+    {
+      "slug": "adestramento-canino",
+      "category": "Pets",
+      "icon": "dog",
+      "colorA": "#92400e",
+      "colorB": "#fcd34d",
+      "price": 27,
+      "names": {
+        "pt": "Adestramento Canino",
+        "es": "Adiestramiento Canino",
+        "en": "Dog Training",
+        "it": "Addestramento del Cane"
+      },
+      "taglines": {
+        "pt": "Comandos e comportamento do seu cão, passo a passo.",
+        "es": "Comandos y comportamiento de tu perro, paso a paso.",
+        "en": "Commands and behavior for your dog, step by step.",
+        "it": "Comandi e comportamento del tuo cane, passo dopo passo."
+      },
+      "modules": 3,
+      "lessons": 15
+    },
+    {
+      "slug": "gatos-felizes",
+      "category": "Pets",
+      "icon": "cat",
+      "colorA": "#6d28d9",
+      "colorB": "#ddd6fe",
+      "price": 27,
+      "names": {
+        "pt": "Gatos Felizes",
+        "es": "Gatos Felices",
+        "en": "Happy Cats",
+        "it": "Gatti Felici"
+      },
+      "taglines": {
+        "pt": "Cuidados, brincadeiras e saúde do seu gato.",
+        "es": "Cuidados, juegos y salud de tu gato.",
+        "en": "Care, play and health for your cat.",
+        "it": "Cure, giochi e salute per il tuo gatto."
+      },
+      "modules": 4,
+      "lessons": 9
+    },
+    {
+      "slug": "alimentacao-natural-pet",
+      "category": "Pets",
+      "icon": "bone",
+      "colorA": "#16a34a",
+      "colorB": "#86efac",
+      "price": 27,
+      "names": {
+        "pt": "Alimentação Natural Pet",
+        "es": "Alimentación Natural Pet",
+        "en": "Natural Pet Food",
+        "it": "Alimentazione Naturale Pet"
+      },
+      "taglines": {
+        "pt": "Receitas naturais e seguras para cães e gatos.",
+        "es": "Recetas naturales y seguras para perros y gatos.",
+        "en": "Natural, safe recipes for dogs and cats.",
+        "it": "Ricette naturali e sicure per cani e gatti."
+      },
+      "modules": 5,
+      "lessons": 10
+    },
+    {
+      "slug": "filhote-sem-estresse",
+      "category": "Pets",
+      "icon": "paw",
+      "colorA": "#db2777",
+      "colorB": "#fbcfe8",
+      "price": 27,
+      "names": {
+        "pt": "Filhote sem Estresse",
+        "es": "Cachorro sin Estrés",
+        "en": "Stress-Free Puppy",
+        "it": "Cucciolo senza Stress"
+      },
+      "taglines": {
+        "pt": "Os primeiros meses do filhote sem bagunça nem choro.",
+        "es": "Los primeros meses del cachorro sin desorden ni llanto.",
+        "en": "Your puppy's first months with no mess and no crying.",
+        "it": "I primi mesi del cucciolo senza disordine e senza pianti."
+      },
+      "modules": 3,
+      "lessons": 11
+    },
+    {
+      "slug": "truques-com-seu-cao",
+      "category": "Pets",
+      "icon": "sparkles",
+      "colorA": "#ea580c",
+      "colorB": "#fed7aa",
+      "price": 27,
+      "names": {
+        "pt": "Truques com seu Cão",
+        "es": "Trucos con tu Perro",
+        "en": "Dog Tricks",
+        "it": "Trucchi con il tuo Cane"
+      },
+      "taglines": {
+        "pt": "Truques divertidos para ensinar brincando.",
+        "es": "Trucos divertidos para enseñar jugando.",
+        "en": "Fun tricks to teach through play.",
+        "it": "Trucchi divertenti da insegnare giocando."
+      },
+      "modules": 4,
+      "lessons": 12
+    },
+    {
+      "slug": "saude-do-seu-pet",
+      "category": "Pets",
+      "icon": "stethoscope",
+      "colorA": "#0891b2",
+      "colorB": "#a5f3fc",
+      "price": 27,
+      "names": {
+        "pt": "Saúde do seu Pet",
+        "es": "Salud de tu Mascota",
+        "en": "Your Pet's Health",
+        "it": "Salute del tuo Animale"
+      },
+      "taglines": {
+        "pt": "Vacinas, sinais de alerta e cuidados do dia a dia.",
+        "es": "Vacunas, señales de alerta y cuidados del día a día.",
+        "en": "Vaccines, warning signs and everyday care.",
+        "it": "Vaccini, segnali di allarme e cure di ogni giorno."
+      },
+      "modules": 5,
+      "lessons": 13
+    }
+  ]
+}
