@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:09,100
+Personalizzare il tuo brand richiede pochi minuti. Nell'Editor, nome, colore, logo e prezzo sono già compilati dall'intelligenza artificiale.
+
+2
+00:00:09,100 --> 00:00:18,660
+Cambia solo ciò che non fa per te: il nome della mini app, il colore principale e le iniziali del logo. L'anteprima mostra subito come la vedrà il cliente.
+
+3
+00:00:18,660 --> 00:00:27,570
+Controllala come se fossi il cliente che compra, pubblicala con un clic e prendi il tuo link. Fatto: la mini app è tua, con il tuo brand.
