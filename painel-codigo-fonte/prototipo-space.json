@@ -1,0 +1,8 @@
+{
+  "description": "Painel completo da Emerald Agency no modelo de prateleira de mini aplicativos: dashboard, catálogo por nicho com capas fotográficas cinematográficas geradas por IA, uma cena realista por tema (54 fotos em 6 atlas WebP), em 4 idiomas (PT/ES/EN/IT, interface, aulas e áudios no idioma escolhido), editor white-label com seções internas (módulos, aulas, plano semanal, artigos, áudios, quiz, e-book, loja, notificações, ajustes em massa, arquivos), gerador e Minhas Páginas, funil de upsells, criativos, materiais, Assinantes com mensagens automáticas, treinamento resumido com apresentadora realista gerada por IA (pessoa fictícia): na aula principal em português ela fala em VÍDEO GERADO DE VERDADE (58 s, 6 trechos gerados da mesma mulher com a mesma voz feminina, boca sincronizada palavra por palavra, legenda e cenas seguindo o relógio do vídeo); nas opcionais e em ES/EN/IT ela fica fixa bonita piscando devagar, sem mexer a boca, com a narração gravada (voz feminina conferida em todas as aulas/idiomas; só no treinamento, aulas dos mini apps seguem voz + cenas), Bastidores ao Vivo (quarta 10h), Comunidade, Sua Opinião, Guia com checklist salvo, Produtos Premium com central do parceiro, fluxo de campanha com pixel, Ajuda, seletor de idioma PT/ES/EN/IT salvo na conta, rodapé com Política de Privacidade/Termos de Uso nos 4 idiomas, prévia ampliável, sair da conta e tela Minha Conta.",
+  "entry": "client/dist/index.html",
+  "name": "Emerald Mini Apps — Emerald Agency",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "emerald-mini-apps-emerald-agency"
+}
